@@ -1,6 +1,6 @@
 # 📊 Large Cap Technical Indicators
 
-Last updated: 2026-12-25 15:27:12 IST
+Last updated: 2026-12-25 22:39:01 IST
 
 ## 📊 MARKET INDEXES
 
