@@ -1,22 +1,21 @@
 # 📊 Large Cap Technical Indicators
 
-Last updated: 2027-01-01 16:15:49 IST
+Last updated: 2027-01-02 00:05:40 IST
 
 ## 📊 MARKET INDEXES
 
 | Symbol | Datetime | Close | Volume | RSI | EMA20 | MACD | VWAP | Signal |
 |--------|----------|------:|-------:|----:|------:|-----:|-----:|:------:|
-| Nifty 50 | 2027-01-01 15:28:00 | 25290.80 | 0 | 39.63 | 25299.96 | 0.9706 | — | 🔴 SELL |
-| BankNifty | 2027-01-01 15:28:00 | 62861.80 | 0 | 44.39 | 62885.70 | 10.6582 | — | 🔴 SELL |
-| Sensex | 2027-01-01 15:28:00 | 82229.24 | 0 | 56.82 | 82225.52 | 4.8981 | — | 🟡 HOLD |
+| Nifty 50 | 2027-01-01 15:28:00 | 25290.80 | 0 | 39.59 | 25299.96 | 0.9765 | — | 🔴 SELL |
+| BankNifty | 2027-01-01 15:28:00 | 62861.80 | 0 | 44.37 | 62885.77 | 10.6512 | — | 🔴 SELL |
+| Sensex | 2027-01-01 15:28:00 | 82229.24 | 0 | 55.02 | 82226.27 | 4.6163 | — | 🟡 HOLD |
 | MidcapNifty | 2027-01-01 15:28:00 | 17683.30 | 0 | 37.73 | 17688.90 | -3.0882 | — | 🟡 HOLD |
-| FinNifty | 2027-01-01 15:28:00 | 28181.45 | 0 | 43.31 | 28190.69 | 2.5853 | — | 🟡 HOLD |
+| FinNifty | 2027-01-01 15:28:00 | 28181.00 | 0 | 43.18 | 28190.51 | 2.5457 | — | 🟡 HOLD |
 
 ## 📈 STOCKS
 
 | Symbol | Datetime | Close | Volume | RSI | EMA20 | MACD | VWAP | Signal |
 |--------|----------|------:|-------:|----:|------:|-----:|-----:|:------:|
-| RELIANCE_NS | 2027-01-01 15:28:00 | 1227.00 | 27,926 | 53.46 | 1227.09 | 0.7945 | 1228.09 | 🟡 HOLD |
 | HDFCBANK_NS | 2027-01-01 15:28:00 | 842.00 | 27,986 | 34.94 | 842.93 | -0.3681 | 842.84 | 🔴 SELL |
 | ICICIBANK_NS | 2027-01-01 15:28:00 | 1630.00 | 45,884 | 47.85 | 1630.29 | -0.0131 | 1630.17 | 🟡 HOLD |
 | INFY_NS | 2027-01-01 15:28:00 | 1076.30 | 24,512 | 51.90 | 1076.24 | 0.1251 | 1076.34 | 🟡 HOLD |
@@ -36,63 +35,6 @@ Last updated: 2027-01-01 16:15:49 IST
 | POWERGRID_NS | 2027-01-01 15:28:00 | 272.35 | 22,378 | 47.58 | 272.41 | -0.0155 | 272.43 | 🔴 SELL |
 | NTPC_NS | 2027-01-01 15:28:00 | 315.80 | 25,345 | 39.78 | 316.13 | -0.0371 | 316.22 | 🟡 HOLD |
 | ONGC_NS | 2027-01-01 15:28:00 | 217.38 | 10,215 | 48.30 | 217.40 | -0.0021 | 217.39 | 🔴 SELL |
-
----
-
-## RELIANCE_NS
-
-**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `1227.00` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
-
-### 📈 Trend Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 1227.44 | SMA 10 | 1227.97 | SMA 20 | 1227.35 |
-| SMA 50 | 1224.59 | SMA 100 | 1222.21 | SMA 200 | 1221.84 |
-| EMA 5 | 1227.40 | EMA 10 | 1227.53 | EMA 20 | 1227.09 |
-| EMA 50 | 1225.21 | EMA 100 | 1223.56 | EMA 200 | 1222.69 |
-| WMA 10 | 1227.65 | WMA 20 | 1227.66 | MACD | 0.7945 |
-| MACD Signal | 1.0718 | MACD Diff | -0.2773 | ADX | 38.71 |
-| ADX+ | 19.42 | ADX- | 18.60 | Aroon Up | 72.00 |
-| Aroon Down | 8.00 | Aroon Ind | 64.00 | CCI | -22.06 |
-| DPO | 0.15 | Mass Index | 25.80 | Ichimoku A | 1227.68 |
-| Ichimoku B | 1224.60 | Ichimoku Base | 1227.20 | Ichimoku Conv | 1228.15 |
-| PSAR | 1229.24 | STC | 0.78 | TRIX | 0.0131 |
-| Vortex + | 0.97 | Vortex - | 0.92 |  |  |
-
-### 🌡️ Volatility Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 1228.29 | KC Middle | 1227.28 | KC Lower | 1226.27 |
-| DC Upper | 1230.00 | DC Middle | 1227.55 | DC Lower | 1225.10 |
-| ATR | 1.02 | BB Upper | 1229.42 | BB Middle | 1227.35 |
-| BB Lower | 1225.28 | BB %B | 0.4155 | BB Width | 0.3374 |
-| Ulcer Index | 0.14 |  |  |  |  |
-
-### ⚡ Momentum Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 40.45 | RSI 14 | 53.46 | RSI 21 | 58.00 |
-| Stoch %K | 18.92 | Stoch %D | 26.04 | ROC | -0.0407 |
-| Williams %R | -81.08 | Awe. Osc. | 1.0638 | KAMA | 1228.24 |
-| PPO | 0.0648 | PVO | -10.6692 | TSI | 26.7263 |
-| Ult. Osc. | 51.47 |  |  |  |  |
-
-### 📦 Volume Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| OBV | 11721354 | CMF | 0.2432 | Acc/Dist | 5606335 |
-| MFI | 58.27 | Force Index | -1661 | EOM | -1342.506794 |
-| VPT | 27276 | NVI | 993.62 | VWAP | 1228.09 |
-
-### 🕯️ Price Action
-
-| Price Chg % |
-|------------:|
-| -0.0244 |
 
 ---
 
@@ -141,9 +83,9 @@ Last updated: 2027-01-01 16:15:49 IST
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 1657626 | CMF | -0.1209 | Acc/Dist | -2447700 |
+| OBV | 1571975 | CMF | -0.1209 | Acc/Dist | -2436993 |
 | MFI | 25.62 | Force Index | -3918 | EOM | -245.653091 |
-| VPT | -1291 | NVI | 968.78 | VWAP | 842.84 |
+| VPT | -1726 | NVI | 969.93 | VWAP | 842.84 |
 
 ### 🕯️ Price Action
 
@@ -198,9 +140,9 @@ Last updated: 2027-01-01 16:15:49 IST
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 3017916 | CMF | 0.1501 | Acc/Dist | 54761 |
+| OBV | 2949759 | CMF | 0.1501 | Acc/Dist | 15086 |
 | MFI | 31.86 | Force Index | -3894 | EOM | 141.619017 |
-| VPT | 134 | NVI | 1000.49 | VWAP | 1630.17 |
+| VPT | 79 | NVI | 1001.72 | VWAP | 1630.17 |
 
 ### 🕯️ Price Action
 
@@ -255,9 +197,9 @@ Last updated: 2027-01-01 16:15:49 IST
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 395575 | CMF | -0.0455 | Acc/Dist | -351085 |
+| OBV | 480941 | CMF | -0.0455 | Acc/Dist | -436451 |
 | MFI | 79.19 | Force Index | 336 | EOM | 0.000000 |
-| VPT | -1111 | NVI | 1016.95 | VWAP | 1076.34 |
+| VPT | -860 | NVI | 1015.55 | VWAP | 1076.34 |
 
 ### 🕯️ Price Action
 
@@ -312,9 +254,9 @@ Last updated: 2027-01-01 16:15:49 IST
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 126585 | CMF | 0.4149 | Acc/Dist | -15288 |
+| OBV | 105362 | CMF | 0.4149 | Acc/Dist | -16840 |
 | MFI | 50.92 | Force Index | -917 | EOM | -89299.799455 |
-| VPT | 226 | NVI | 977.29 | VWAP | 2504.66 |
+| VPT | 201 | NVI | 979.27 | VWAP | 2504.66 |
 
 ### 🕯️ Price Action
 
@@ -369,9 +311,9 @@ Last updated: 2027-01-01 16:15:49 IST
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 15886417 | CMF | 0.0135 | Acc/Dist | 8423333 |
+| OBV | 15832163 | CMF | 0.0135 | Acc/Dist | 8471560 |
 | MFI | 42.60 | Force Index | -935 | EOM | -311.256059 |
-| VPT | 1603 | NVI | 986.07 | VWAP | 298.03 |
+| VPT | 1584 | NVI | 986.57 | VWAP | 298.03 |
 
 ### 🕯️ Price Action
 
@@ -426,9 +368,9 @@ Last updated: 2027-01-01 16:15:49 IST
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 715309 | CMF | 0.1654 | Acc/Dist | 278769 |
+| OBV | 708859 | CMF | 0.1654 | Acc/Dist | 284186 |
 | MFI | 57.94 | Force Index | -1737 | EOM | -208329.181282 |
-| VPT | 482 | NVI | 1000.39 | VWAP | 2139.18 |
+| VPT | 480 | NVI | 999.77 | VWAP | 2139.18 |
 
 ### 🕯️ Price Action
 
@@ -483,9 +425,9 @@ Last updated: 2027-01-01 16:15:49 IST
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 2607101 | CMF | 0.2345 | Acc/Dist | 1698075 |
+| OBV | 2562548 | CMF | 0.2345 | Acc/Dist | 1667348 |
 | MFI | 66.21 | Force Index | -4196 | EOM | -333.441646 |
-| VPT | -320 | NVI | 983.60 | VWAP | 1070.50 |
+| VPT | -645 | NVI | 993.24 | VWAP | 1070.50 |
 
 ### 🕯️ Price Action
 
@@ -540,9 +482,9 @@ Last updated: 2027-01-01 16:15:49 IST
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 1924749 | CMF | 0.0740 | Acc/Dist | 491989 |
+| OBV | 1904644 | CMF | 0.0740 | Acc/Dist | 498338 |
 | MFI | 38.32 | Force Index | 1239 | EOM | -4202.455783 |
-| VPT | 1523 | NVI | 1008.01 | VWAP | 1970.49 |
+| VPT | 1497 | NVI | 1011.83 | VWAP | 1970.49 |
 
 ### 🕯️ Price Action
 
@@ -597,9 +539,9 @@ Last updated: 2027-01-01 16:15:49 IST
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 1165660 | CMF | 0.3745 | Acc/Dist | 2844388 |
+| OBV | 1136902 | CMF | 0.3745 | Acc/Dist | 2830009 |
 | MFI | 77.42 | Force Index | 26 | EOM | -1352.548900 |
-| VPT | 366 | NVI | 991.78 | VWAP | 518.66 |
+| VPT | 258 | NVI | 995.72 | VWAP | 518.66 |
 
 ### 🕯️ Price Action
 
@@ -654,9 +596,9 @@ Last updated: 2027-01-01 16:15:49 IST
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 363596 | CMF | -0.0408 | Acc/Dist | 196974 |
+| OBV | 355823 | CMF | -0.0408 | Acc/Dist | 200959 |
 | MFI | 20.27 | Force Index | -3432 | EOM | -301281.868215 |
-| VPT | -55 | NVI | 977.35 | VWAP | 4209.19 |
+| VPT | -88 | NVI | 983.36 | VWAP | 4209.19 |
 
 ### 🕯️ Price Action
 
@@ -711,9 +653,9 @@ Last updated: 2027-01-01 16:15:49 IST
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 1175382 | CMF | 0.4670 | Acc/Dist | 199487 |
+| OBV | 1145642 | CMF | 0.4670 | Acc/Dist | 217855 |
 | MFI | 59.57 | Force Index | 1894 | EOM | -9079.398651 |
-| VPT | 874 | NVI | 999.47 | VWAP | 1423.54 |
+| VPT | 854 | NVI | 1001.47 | VWAP | 1423.54 |
 
 ### 🕯️ Price Action
 
@@ -768,9 +710,9 @@ Last updated: 2027-01-01 16:15:49 IST
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 1769645 | CMF | -0.0977 | Acc/Dist | 472668 |
+| OBV | 1736212 | CMF | -0.0977 | Acc/Dist | 479537 |
 | MFI | 52.25 | Force Index | -1119 | EOM | -3013.264655 |
-| VPT | 222 | NVI | 1011.76 | VWAP | 1104.14 |
+| VPT | 58 | NVI | 1018.63 | VWAP | 1104.14 |
 
 ### 🕯️ Price Action
 
@@ -825,9 +767,9 @@ Last updated: 2027-01-01 16:15:49 IST
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 225432 | CMF | 0.0551 | Acc/Dist | 245095 |
+| OBV | 221178 | CMF | 0.0551 | Acc/Dist | 248328 |
 | MFI | 37.80 | Force Index | -471 | EOM | -23582.346534 |
-| VPT | 91 | NVI | 955.01 | VWAP | 2452.69 |
+| VPT | 42 | NVI | 968.92 | VWAP | 2452.69 |
 
 ### 🕯️ Price Action
 
@@ -882,9 +824,9 @@ Last updated: 2027-01-01 16:15:49 IST
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 41369 | CMF | -0.2057 | Acc/Dist | -22761 |
+| OBV | 46073 | CMF | -0.2057 | Acc/Dist | -19289 |
 | MFI | 38.27 | Force Index | -3908 | EOM | -1281240.113888 |
-| VPT | -327 | NVI | 956.10 | VWAP | 13034.99 |
+| VPT | -295 | NVI | 959.28 | VWAP | 13034.99 |
 
 ### 🕯️ Price Action
 
@@ -939,7 +881,7 @@ Last updated: 2027-01-01 16:15:49 IST
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 716563 | CMF | 0.1666 | Acc/Dist | 706862 |
+| OBV | 723521 | CMF | 0.1666 | Acc/Dist | 713820 |
 | MFI | 12.84 | Force Index | -1059 | EOM | -10178.426016 |
 | VPT | -143 | NVI | 1041.47 | VWAP | 2144.52 |
 
@@ -996,9 +938,9 @@ Last updated: 2027-01-01 16:15:49 IST
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | -293358 | CMF | 0.6922 | Acc/Dist | -646189 |
+| OBV | -232059 | CMF | 0.6922 | Acc/Dist | -707488 |
 | MFI | 75.55 | Force Index | 29 | EOM | -25.593327 |
-| VPT | -897 | NVI | 1038.47 | VWAP | 184.25 |
+| VPT | -731 | NVI | 1033.62 | VWAP | 184.25 |
 
 ### 🕯️ Price Action
 
@@ -1053,9 +995,9 @@ Last updated: 2027-01-01 16:15:49 IST
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 7176720 | CMF | -0.0501 | Acc/Dist | 3358961 |
+| OBV | 7152300 | CMF | -0.0501 | Acc/Dist | 3377953 |
 | MFI | 34.82 | Force Index | -119 | EOM | 50.278726 |
-| VPT | 5741 | NVI | 999.97 | VWAP | 272.43 |
+| VPT | 5679 | NVI | 1000.71 | VWAP | 272.43 |
 
 ### 🕯️ Price Action
 
@@ -1110,9 +1052,9 @@ Last updated: 2027-01-01 16:15:49 IST
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 3952398 | CMF | -0.0973 | Acc/Dist | 1929240 |
+| OBV | 3912472 | CMF | -0.0973 | Acc/Dist | 1947390 |
 | MFI | 36.99 | Force Index | -1349 | EOM | -769.383123 |
-| VPT | 3803 | NVI | 1001.85 | VWAP | 316.22 |
+| VPT | 3613 | NVI | 1004.40 | VWAP | 316.22 |
 
 ### 🕯️ Price Action
 
@@ -1167,9 +1109,9 @@ Last updated: 2027-01-01 16:15:49 IST
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 823097 | CMF | 0.0572 | Acc/Dist | 637269 |
+| OBV | 710271 | CMF | 0.0572 | Acc/Dist | 553931 |
 | MFI | 47.44 | Force Index | 225 | EOM | -21.530473 |
-| VPT | -838 | NVI | 1011.87 | VWAP | 217.39 |
+| VPT | -1088 | NVI | 1014.55 | VWAP | 217.39 |
 
 ### 🕯️ Price Action
 
