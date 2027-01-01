@@ -1,548 +1,833 @@
 # 📊 Large Cap Technical Indicators
 
-Last updated: 2026-12-31 23:28:21 IST
+Last updated: 2027-01-01 16:15:49 IST
 
 ## 📊 MARKET INDEXES
 
 | Symbol | Datetime | Close | Volume | RSI | EMA20 | MACD | VWAP | Signal |
 |--------|----------|------:|-------:|----:|------:|-----:|-----:|:------:|
-| Nifty 50 | 2026-12-31 15:28:00 | 25263.25 | 0 | 62.78 | 25252.34 | 12.8764 | — | 🟡 HOLD |
-| BankNifty | 2026-12-31 15:28:00 | 62844.25 | 0 | 54.11 | 62839.67 | 24.6088 | — | 🟡 HOLD |
-| Sensex | 2026-12-31 15:28:00 | 82112.68 | 0 | 61.96 | 82085.61 | 23.3333 | — | 🟡 HOLD |
-| MidcapNifty | 2026-12-31 15:28:00 | 17686.95 | 0 | 67.81 | 17677.94 | 11.0443 | — | 🟡 HOLD |
-| FinNifty | 2026-12-31 15:28:00 | 28149.60 | 0 | 58.90 | 28139.24 | 13.6427 | — | 🟡 HOLD |
+| Nifty 50 | 2027-01-01 15:28:00 | 25290.80 | 0 | 39.63 | 25299.96 | 0.9706 | — | 🔴 SELL |
+| BankNifty | 2027-01-01 15:28:00 | 62861.80 | 0 | 44.39 | 62885.70 | 10.6582 | — | 🔴 SELL |
+| Sensex | 2027-01-01 15:28:00 | 82229.24 | 0 | 56.82 | 82225.52 | 4.8981 | — | 🟡 HOLD |
+| MidcapNifty | 2027-01-01 15:28:00 | 17683.30 | 0 | 37.73 | 17688.90 | -3.0882 | — | 🟡 HOLD |
+| FinNifty | 2027-01-01 15:28:00 | 28181.45 | 0 | 43.31 | 28190.69 | 2.5853 | — | 🟡 HOLD |
 
 ## 📈 STOCKS
 
 | Symbol | Datetime | Close | Volume | RSI | EMA20 | MACD | VWAP | Signal |
 |--------|----------|------:|-------:|----:|------:|-----:|-----:|:------:|
-| RELIANCE_NS | 2026-12-31 15:28:00 | 1227.40 | 28,056 | 60.15 | 1226.10 | 1.1946 | 1226.86 | 🟢 BUY |
-| HDFCBANK_NS | 2026-12-31 15:28:00 | 846.70 | 129,556 | 56.36 | 846.09 | 0.2448 | 846.16 | 🟡 HOLD |
-| ICICIBANK_NS | 2026-12-31 15:28:00 | 1627.10 | 55,013 | 55.44 | 1626.35 | 1.0804 | 1627.00 | 🟡 HOLD |
-| INFY_NS | 2026-12-31 15:28:00 | 1086.10 | 43,554 | 48.76 | 1086.54 | 0.5060 | 1086.84 | 🔴 SELL |
-| TCS_NS | 2026-12-31 15:28:00 | 2515.50 | 13,712 | 63.77 | 2512.97 | 2.2090 | 2514.40 | 🟢 BUY |
-| ITC_NS | 2026-12-31 15:28:00 | 296.10 | 40,137 | 59.66 | 295.93 | 0.1400 | 296.00 | 🟡 HOLD |
-| HINDUNILVR_NS | 2026-12-31 15:28:00 | 2112.00 | 4,127 | 36.70 | 2114.38 | -0.3348 | 2114.21 | 🔴 SELL |
-| SBIN_NS | 2026-12-31 15:28:00 | 1079.30 | 34,419 | 42.69 | 1080.39 | 0.1731 | 1080.63 | 🟡 HOLD |
-| BHARTIARTL_NS | 2026-12-31 15:28:00 | 1958.60 | 29,941 | 55.89 | 1958.07 | 0.8053 | 1958.33 | 🟢 BUY |
-| KOTAKBANK_NS | 2026-12-31 15:28:00 | 518.70 | 39,413 | 53.74 | 518.62 | 0.2663 | 518.84 | 🟡 HOLD |
-| LT_NS | 2026-12-31 15:28:00 | 4188.70 | 6,610 | 52.50 | 4188.26 | 0.7678 | 4189.61 | 🟡 HOLD |
-| AXISBANK_NS | 2026-12-31 15:28:00 | 1395.80 | 38,247 | 42.22 | 1397.19 | 0.0316 | 1397.66 | 🔴 SELL |
-| BAJFINANCE_NS | 2026-12-31 15:28:00 | 1098.70 | 37,202 | 62.30 | 1097.66 | 0.9719 | 1098.17 | 🟡 HOLD |
-| ASIANPAINT_NS | 2026-12-31 15:28:00 | 2454.90 | 4,521 | 44.19 | 2456.34 | 0.4447 | 2456.79 | 🟡 HOLD |
-| MARUTI_NS | 2026-12-31 15:28:00 | 12922.00 | 4,433 | 38.52 | 12941.55 | -0.3864 | 12939.45 | 🟡 HOLD |
-| SUNPHARMA_NS | 2026-12-31 15:28:00 | 2138.50 | 11,010 | 51.38 | 2138.47 | 0.6683 | 2138.86 | 🟡 HOLD |
-| WIPRO_NS | 2026-12-31 15:28:00 | 185.27 | 24,114 | 58.20 | 185.19 | 0.0507 | 185.20 | 🟡 HOLD |
-| POWERGRID_NS | 2026-12-31 15:28:00 | 272.40 | 503,769 | 76.50 | 271.18 | 0.3129 | 271.74 | 🟢 BUY |
-| NTPC_NS | 2026-12-31 15:28:00 | 315.00 | 50,630 | 57.78 | 314.83 | 0.2575 | 315.02 | 🟡 HOLD |
-| ONGC_NS | 2026-12-31 15:28:00 | 216.50 | 14,125 | 72.59 | 216.34 | 0.1051 | 216.38 | 🟢 BUY |
+| RELIANCE_NS | 2027-01-01 15:28:00 | 1227.00 | 27,926 | 53.46 | 1227.09 | 0.7945 | 1228.09 | 🟡 HOLD |
+| HDFCBANK_NS | 2027-01-01 15:28:00 | 842.00 | 27,986 | 34.94 | 842.93 | -0.3681 | 842.84 | 🔴 SELL |
+| ICICIBANK_NS | 2027-01-01 15:28:00 | 1630.00 | 45,884 | 47.85 | 1630.29 | -0.0131 | 1630.17 | 🟡 HOLD |
+| INFY_NS | 2027-01-01 15:28:00 | 1076.30 | 24,512 | 51.90 | 1076.24 | 0.1251 | 1076.34 | 🟡 HOLD |
+| TCS_NS | 2027-01-01 15:28:00 | 2503.90 | 5,039 | 50.21 | 2504.46 | 1.0053 | 2504.66 | 🟡 HOLD |
+| ITC_NS | 2027-01-01 15:28:00 | 297.70 | 20,882 | 36.26 | 298.01 | -0.0645 | 298.03 | 🔴 SELL |
+| HINDUNILVR_NS | 2027-01-01 15:28:00 | 2136.80 | 4,116 | 45.01 | 2138.25 | 0.2393 | 2139.18 | 🟡 HOLD |
+| SBIN_NS | 2027-01-01 15:28:00 | 1070.50 | 115,472 | 53.30 | 1070.34 | 0.3095 | 1070.50 | 🟢 BUY |
+| BHARTIARTL_NS | 2027-01-01 15:28:00 | 1971.70 | 18,086 | 55.46 | 1970.96 | 0.0286 | 1970.49 | 🟢 BUY |
+| KOTAKBANK_NS | 2027-01-01 15:28:00 | 518.50 | 18,113 | 50.73 | 518.58 | 0.2528 | 518.66 | 🟡 HOLD |
+| LT_NS | 2027-01-01 15:28:00 | 4205.50 | 4,235 | 37.05 | 4209.04 | -1.0451 | 4209.19 | 🔴 SELL |
+| AXISBANK_NS | 2027-01-01 15:28:00 | 1423.80 | 10,739 | 56.58 | 1423.30 | 0.8747 | 1423.54 | 🟡 HOLD |
+| BAJFINANCE_NS | 2027-01-01 15:28:00 | 1104.00 | 20,077 | 50.25 | 1104.13 | 0.1620 | 1104.14 | 🟡 HOLD |
+| ASIANPAINT_NS | 2027-01-01 15:28:00 | 2451.50 | 1,908 | 38.73 | 2452.90 | -0.4799 | 2452.69 | 🔴 SELL |
+| MARUTI_NS | 2027-01-01 15:28:00 | 13027.00 | 3,161 | 45.12 | 13033.27 | -1.5373 | 13034.99 | 🟡 HOLD |
+| SUNPHARMA_NS | 2027-01-01 15:28:00 | 2142.00 | 5,945 | 30.64 | 2144.40 | -1.2418 | 2144.52 | 🔴 SELL |
+| WIPRO_NS | 2027-01-01 15:28:00 | 184.21 | 4,102 | 47.73 | 184.23 | 0.0230 | 184.25 | 🟡 HOLD |
+| POWERGRID_NS | 2027-01-01 15:28:00 | 272.35 | 22,378 | 47.58 | 272.41 | -0.0155 | 272.43 | 🔴 SELL |
+| NTPC_NS | 2027-01-01 15:28:00 | 315.80 | 25,345 | 39.78 | 316.13 | -0.0371 | 316.22 | 🟡 HOLD |
+| ONGC_NS | 2027-01-01 15:28:00 | 217.38 | 10,215 | 48.30 | 217.40 | -0.0021 | 217.39 | 🔴 SELL |
 
 ---
 
 ## RELIANCE_NS
 
-**Datetime:** `2026-12-31 15:28:00` &nbsp;|&nbsp; **Close:** `1227.40` &nbsp;|&nbsp; **Signal:** 🟢 **BUY**
+**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `1227.00` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
 
 ### 📈 Trend Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 1227.44 | SMA 10 | 1227.02 | SMA 20 | 1225.92 |
-| SMA 50 | 1223.68 | SMA 100 | 1221.90 | SMA 200 | 1220.71 |
-| EMA 5 | 1227.45 | EMA 10 | 1227.02 | EMA 20 | 1226.10 |
-| EMA 50 | 1224.29 | EMA 100 | 1222.87 | EMA 200 | 1221.57 |
-| WMA 10 | 1227.41 | WMA 20 | 1226.62 | MACD | 1.1946 |
-| MACD Signal | 1.1238 | MACD Diff | 0.0708 | ADX | 41.80 |
-| ADX+ | 32.52 | ADX- | 13.46 | Aroon Up | 80.00 |
-| Aroon Down | 0.00 | Aroon Ind | 80.00 | CCI | 79.70 |
-| DPO | -0.52 | Mass Index | 27.82 | Ichimoku A | 1226.57 |
-| Ichimoku B | 1225.35 | Ichimoku Base | 1225.85 | Ichimoku Conv | 1227.30 |
-| PSAR | 1224.84 | STC | 100.00 | TRIX | 0.0134 |
-| Vortex + | 1.13 | Vortex - | 0.83 |  |  |
+| SMA 5 | 1227.44 | SMA 10 | 1227.97 | SMA 20 | 1227.35 |
+| SMA 50 | 1224.59 | SMA 100 | 1222.21 | SMA 200 | 1221.84 |
+| EMA 5 | 1227.40 | EMA 10 | 1227.53 | EMA 20 | 1227.09 |
+| EMA 50 | 1225.21 | EMA 100 | 1223.56 | EMA 200 | 1222.69 |
+| WMA 10 | 1227.65 | WMA 20 | 1227.66 | MACD | 0.7945 |
+| MACD Signal | 1.0718 | MACD Diff | -0.2773 | ADX | 38.71 |
+| ADX+ | 19.42 | ADX- | 18.60 | Aroon Up | 72.00 |
+| Aroon Down | 8.00 | Aroon Ind | 64.00 | CCI | -22.06 |
+| DPO | 0.15 | Mass Index | 25.80 | Ichimoku A | 1227.68 |
+| Ichimoku B | 1224.60 | Ichimoku Base | 1227.20 | Ichimoku Conv | 1228.15 |
+| PSAR | 1229.24 | STC | 0.78 | TRIX | 0.0131 |
+| Vortex + | 0.97 | Vortex - | 0.92 |  |  |
 
 ### 🌡️ Volatility Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 1227.01 | KC Middle | 1225.85 | KC Lower | 1224.69 |
-| DC Upper | 1229.70 | DC Middle | 1226.10 | DC Lower | 1222.50 |
-| ATR | 1.14 | BB Upper | 1228.85 | BB Middle | 1225.92 |
-| BB Lower | 1222.99 | BB %B | 0.7529 | BB Width | 0.4774 |
-| Ulcer Index | 0.09 |  |  |  |  |
+| KC Upper | 1228.29 | KC Middle | 1227.28 | KC Lower | 1226.27 |
+| DC Upper | 1230.00 | DC Middle | 1227.55 | DC Lower | 1225.10 |
+| ATR | 1.02 | BB Upper | 1229.42 | BB Middle | 1227.35 |
+| BB Lower | 1225.28 | BB %B | 0.4155 | BB Width | 0.3374 |
+| Ulcer Index | 0.14 |  |  |  |  |
 
 ### ⚡ Momentum Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 57.49 | RSI 14 | 60.15 | RSI 21 | 60.52 |
-| Stoch %K | 55.77 | Stoch %D | 61.10 | ROC | 0.1224 |
-| Williams %R | -44.23 | Awe. Osc. | 3.0303 | KAMA | 1225.97 |
-| PPO | 0.0975 | PVO | 0.6198 | TSI | 25.5709 |
-| Ult. Osc. | 62.86 |  |  |  |  |
+| RSI 7 | 40.45 | RSI 14 | 53.46 | RSI 21 | 58.00 |
+| Stoch %K | 18.92 | Stoch %D | 26.04 | ROC | -0.0407 |
+| Williams %R | -81.08 | Awe. Osc. | 1.0638 | KAMA | 1228.24 |
+| PPO | 0.0648 | PVO | -10.6692 | TSI | 26.7263 |
+| Ult. Osc. | 51.47 |  |  |  |  |
 
 ### 📦 Volume Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 13017182 | CMF | 0.2765 | Acc/Dist | 5781690 |
-| MFI | 48.33 | Force Index | 11251 | EOM | -1995.860048 |
-| VPT | 27242 | NVI | 982.15 | VWAP | 1226.86 |
+| OBV | 11721354 | CMF | 0.2432 | Acc/Dist | 5606335 |
+| MFI | 58.27 | Force Index | -1661 | EOM | -1342.506794 |
+| VPT | 27276 | NVI | 993.62 | VWAP | 1228.09 |
 
 ### 🕯️ Price Action
 
 | Price Chg % |
 |------------:|
-| -0.0163 |
+| -0.0244 |
 
 ---
 
 ## HDFCBANK_NS
 
-**Datetime:** `2026-12-31 15:28:00` &nbsp;|&nbsp; **Close:** `846.70` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
+**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `842.00` &nbsp;|&nbsp; **Signal:** 🔴 **SELL**
 
 ### 📈 Trend Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 846.39 | SMA 10 | 846.09 | SMA 20 | 846.10 |
-| SMA 50 | 845.65 | SMA 100 | 844.77 | SMA 200 | 843.56 |
-| EMA 5 | 846.52 | EMA 10 | 846.30 | EMA 20 | 846.09 |
-| EMA 50 | 845.65 | EMA 100 | 844.97 | EMA 200 | 843.62 |
-| WMA 10 | 846.30 | WMA 20 | 846.16 | MACD | 0.2448 |
-| MACD Signal | 0.1766 | MACD Diff | 0.0682 | ADX | 15.54 |
-| ADX+ | 21.34 | ADX- | 22.16 | Aroon Up | 92.00 |
-| Aroon Down | 4.00 | Aroon Ind | 88.00 | CCI | 84.92 |
-| DPO | 0.40 | Mass Index | 27.31 | Ichimoku A | 846.25 |
-| Ichimoku B | 846.15 | Ichimoku Base | 846.15 | Ichimoku Conv | 846.35 |
-| PSAR | 845.25 | STC | 63.93 | TRIX | 0.0029 |
-| Vortex + | 1.05 | Vortex - | 0.91 |  |  |
+| SMA 5 | 842.34 | SMA 10 | 842.65 | SMA 20 | 843.06 |
+| SMA 50 | 843.45 | SMA 100 | 843.22 | SMA 200 | 844.07 |
+| EMA 5 | 842.35 | EMA 10 | 842.60 | EMA 20 | 842.93 |
+| EMA 50 | 843.26 | EMA 100 | 843.45 | EMA 200 | 843.52 |
+| WMA 10 | 842.45 | WMA 20 | 842.80 | MACD | -0.3681 |
+| MACD Signal | -0.2608 | MACD Diff | -0.1073 | ADX | 31.46 |
+| ADX+ | 9.13 | ADX- | 30.61 | Aroon Up | 0.00 |
+| Aroon Down | 84.00 | Aroon Ind | -84.00 | CCI | -116.24 |
+| DPO | 0.44 | Mass Index | 23.84 | Ichimoku A | 842.93 |
+| Ichimoku B | 843.70 | Ichimoku Base | 842.98 | Ichimoku Conv | 842.88 |
+| PSAR | 843.36 | STC | 0.82 | TRIX | -0.0045 |
+| Vortex + | 0.78 | Vortex - | 1.10 |  |  |
 
 ### 🌡️ Volatility Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 846.85 | KC Middle | 846.08 | KC Lower | 845.32 |
-| DC Upper | 847.50 | DC Middle | 846.33 | DC Lower | 845.15 |
-| ATR | 0.75 | BB Upper | 847.11 | BB Middle | 846.10 |
-| BB Lower | 845.09 | BB %B | 0.7975 | BB Width | 0.2384 |
-| Ulcer Index | 0.09 |  |  |  |  |
+| KC Upper | 843.62 | KC Middle | 843.10 | KC Lower | 842.58 |
+| DC Upper | 843.95 | DC Middle | 842.98 | DC Lower | 842.00 |
+| ATR | 0.53 | BB Upper | 844.23 | BB Middle | 843.06 |
+| BB Lower | 841.90 | BB %B | 0.0421 | BB Width | 0.2758 |
+| Ulcer Index | 0.14 |  |  |  |  |
 
 ### ⚡ Momentum Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 58.64 | RSI 14 | 56.36 | RSI 21 | 55.76 |
-| Stoch %K | 65.22 | Stoch %D | 71.74 | ROC | 0.0000 |
-| Williams %R | -34.78 | Awe. Osc. | 0.4679 | KAMA | 845.59 |
-| PPO | 0.0289 | PVO | 15.5446 | TSI | 8.2900 |
-| Ult. Osc. | 58.62 |  |  |  |  |
+| RSI 7 | 26.02 | RSI 14 | 34.94 | RSI 21 | 39.21 |
+| Stoch %K | 0.00 | Stoch %D | 15.38 | ROC | -0.1245 |
+| Williams %R | -100.00 | Awe. Osc. | -1.1282 | KAMA | 842.95 |
+| PPO | -0.0437 | PVO | 3.8425 | TSI | -18.0029 |
+| Ult. Osc. | 43.61 |  |  |  |  |
 
 ### 📦 Volume Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 3006132 | CMF | 0.0569 | Acc/Dist | -1797497 |
-| MFI | 54.65 | Force Index | 21687 | EOM | -289.467789 |
-| VPT | -762 | NVI | 964.21 | VWAP | 846.16 |
+| OBV | 1657626 | CMF | -0.1209 | Acc/Dist | -2447700 |
+| MFI | 25.62 | Force Index | -3918 | EOM | -245.653091 |
+| VPT | -1291 | NVI | 968.78 | VWAP | 842.84 |
 
 ### 🕯️ Price Action
 
 | Price Chg % |
 |------------:|
-| -0.0118 |
+| -0.0534 |
 
 ---
 
 ## ICICIBANK_NS
 
-**Datetime:** `2026-12-31 15:28:00` &nbsp;|&nbsp; **Close:** `1627.10` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
+**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `1630.00` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
 
 ### 📈 Trend Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 1627.24 | SMA 10 | 1627.08 | SMA 20 | 1626.72 |
-| SMA 50 | 1623.66 | SMA 100 | 1623.10 | SMA 200 | 1623.51 |
-| EMA 5 | 1627.30 | EMA 10 | 1627.10 | EMA 20 | 1626.35 |
-| EMA 50 | 1624.72 | EMA 100 | 1624.00 | EMA 200 | 1624.35 |
-| WMA 10 | 1627.16 | WMA 20 | 1627.14 | MACD | 1.0804 |
-| MACD Signal | 1.2031 | MACD Diff | -0.1227 | ADX | 22.93 |
-| ADX+ | 24.87 | ADX- | 13.99 | Aroon Up | 96.00 |
-| Aroon Down | 0.00 | Aroon Ind | 96.00 | CCI | 62.49 |
-| DPO | 1.47 | Mass Index | 26.12 | Ichimoku A | 1625.72 |
-| Ichimoku B | 1624.00 | Ichimoku Base | 1624.60 | Ichimoku Conv | 1626.85 |
-| PSAR | 1625.00 | STC | 60.81 | TRIX | 0.0115 |
-| Vortex + | 0.99 | Vortex - | 0.97 |  |  |
+| SMA 5 | 1630.34 | SMA 10 | 1630.25 | SMA 20 | 1630.35 |
+| SMA 50 | 1629.97 | SMA 100 | 1629.75 | SMA 200 | 1633.29 |
+| EMA 5 | 1630.22 | EMA 10 | 1630.25 | EMA 20 | 1630.29 |
+| EMA 50 | 1630.25 | EMA 100 | 1630.84 | EMA 200 | 1632.16 |
+| WMA 10 | 1630.24 | WMA 20 | 1630.26 | MACD | -0.0131 |
+| MACD Signal | 0.0199 | MACD Diff | -0.0330 | ADX | 11.26 |
+| ADX+ | 13.42 | ADX- | 14.20 | Aroon Up | 4.00 |
+| Aroon Down | 76.00 | Aroon Ind | -72.00 | CCI | -72.92 |
+| DPO | -0.45 | Mass Index | 24.61 | Ichimoku A | 1630.30 |
+| Ichimoku B | 1630.00 | Ichimoku Base | 1630.55 | Ichimoku Conv | 1630.05 |
+| PSAR | 1630.86 | STC | 59.80 | TRIX | 0.0002 |
+| Vortex + | 0.95 | Vortex - | 0.99 |  |  |
 
 ### 🌡️ Volatility Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 1628.28 | KC Middle | 1626.61 | KC Lower | 1624.95 |
-| DC Upper | 1629.20 | DC Middle | 1625.35 | DC Lower | 1621.50 |
-| ATR | 1.73 | BB Upper | 1629.86 | BB Middle | 1626.72 |
-| BB Lower | 1623.59 | BB %B | 0.5599 | BB Width | 0.3850 |
+| KC Upper | 1631.32 | KC Middle | 1630.31 | KC Lower | 1629.30 |
+| DC Upper | 1631.30 | DC Middle | 1630.20 | DC Lower | 1629.10 |
+| ATR | 1.10 | BB Upper | 1631.23 | BB Middle | 1630.35 |
+| BB Lower | 1629.47 | BB %B | 0.3016 | BB Width | 0.1082 |
 | Ulcer Index | 0.08 |  |  |  |  |
 
 ### ⚡ Momentum Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 51.75 | RSI 14 | 55.44 | RSI 21 | 55.89 |
-| Stoch %K | 55.32 | Stoch %D | 72.20 | ROC | -0.0307 |
-| Williams %R | -44.68 | Awe. Osc. | 2.9965 | KAMA | 1626.34 |
-| PPO | 0.0665 | PVO | 3.3896 | TSI | 17.7069 |
-| Ult. Osc. | 54.46 |  |  |  |  |
+| RSI 7 | 45.80 | RSI 14 | 47.85 | RSI 21 | 48.76 |
+| Stoch %K | 47.37 | Stoch %D | 56.14 | ROC | -0.0184 |
+| Williams %R | -52.63 | Awe. Osc. | -0.3435 | KAMA | 1630.58 |
+| PPO | -0.0008 | PVO | 6.6683 | TSI | -0.3900 |
+| Ult. Osc. | 53.76 |  |  |  |  |
 
 ### 📦 Volume Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 3116520 | CMF | 0.1482 | Acc/Dist | -849086 |
-| MFI | 52.54 | Force Index | 6511 | EOM | -1145.135047 |
-| VPT | -358 | NVI | 1002.47 | VWAP | 1627.00 |
+| OBV | 3017916 | CMF | 0.1501 | Acc/Dist | 54761 |
+| MFI | 31.86 | Force Index | -3894 | EOM | 141.619017 |
+| VPT | 134 | NVI | 1000.49 | VWAP | 1630.17 |
 
 ### 🕯️ Price Action
 
 | Price Chg % |
 |------------:|
-| -0.0246 |
+| -0.0307 |
 
 ---
 
 ## INFY_NS
 
-**Datetime:** `2026-12-31 15:28:00` &nbsp;|&nbsp; **Close:** `1086.10` &nbsp;|&nbsp; **Signal:** 🔴 **SELL**
+**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `1076.30` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
 
 ### 📈 Trend Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 1087.10 | SMA 10 | 1087.11 | SMA 20 | 1086.48 |
-| SMA 50 | 1085.42 | SMA 100 | 1084.29 | SMA 200 | 1084.26 |
-| EMA 5 | 1086.85 | EMA 10 | 1086.89 | EMA 20 | 1086.54 |
-| EMA 50 | 1085.65 | EMA 100 | 1085.03 | EMA 200 | 1085.16 |
-| WMA 10 | 1087.16 | WMA 20 | 1086.81 | MACD | 0.5060 |
-| MACD Signal | 0.5719 | MACD Diff | -0.0659 | ADX | 25.28 |
-| ADX+ | 27.22 | ADX- | 29.03 | Aroon Up | 84.00 |
-| Aroon Down | 12.00 | Aroon Ind | 72.00 | CCI | -32.77 |
-| DPO | -0.57 | Mass Index | 26.91 | Ichimoku A | 1087.50 |
-| Ichimoku B | 1086.55 | Ichimoku Base | 1087.40 | Ichimoku Conv | 1087.60 |
-| PSAR | 1089.75 | STC | 44.46 | TRIX | 0.0076 |
-| Vortex + | 0.96 | Vortex - | 0.81 |  |  |
+| SMA 5 | 1076.40 | SMA 10 | 1076.33 | SMA 20 | 1076.25 |
+| SMA 50 | 1075.85 | SMA 100 | 1075.22 | SMA 200 | 1077.48 |
+| EMA 5 | 1076.35 | EMA 10 | 1076.32 | EMA 20 | 1076.24 |
+| EMA 50 | 1075.99 | EMA 100 | 1076.18 | EMA 200 | 1077.57 |
+| WMA 10 | 1076.36 | WMA 20 | 1076.29 | MACD | 0.1251 |
+| MACD Signal | 0.1374 | MACD Diff | -0.0123 | ADX | 14.47 |
+| ADX+ | 10.64 | ADX- | 14.77 | Aroon Up | 100.00 |
+| Aroon Down | 24.00 | Aroon Ind | 76.00 | CCI | 89.70 |
+| DPO | -0.25 | Mass Index | 25.17 | Ichimoku A | 1076.17 |
+| Ichimoku B | 1075.75 | Ichimoku Base | 1076.05 | Ichimoku Conv | 1076.30 |
+| PSAR | 1075.60 | STC | 82.38 | TRIX | 0.0018 |
+| Vortex + | 0.97 | Vortex - | 0.88 |  |  |
 
 ### 🌡️ Volatility Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 1087.20 | KC Middle | 1086.41 | KC Lower | 1085.62 |
-| DC Upper | 1089.90 | DC Middle | 1087.50 | DC Lower | 1085.10 |
-| ATR | 0.94 | BB Upper | 1088.52 | BB Middle | 1086.48 |
-| BB Lower | 1084.43 | BB %B | 0.4083 | BB Width | 0.3765 |
-| Ulcer Index | 0.15 |  |  |  |  |
-
-### ⚡ Momentum Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 42.19 | RSI 14 | 48.76 | RSI 21 | 51.11 |
-| Stoch %K | 17.39 | Stoch %D | 31.16 | ROC | 0.0737 |
-| Williams %R | -82.61 | Awe. Osc. | 1.3556 | KAMA | 1086.42 |
-| PPO | 0.0466 | PVO | 7.2236 | TSI | 14.9593 |
-| Ult. Osc. | 55.36 |  |  |  |  |
-
-### 📦 Volume Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| OBV | 164156 | CMF | 0.1275 | Acc/Dist | -302456 |
-| MFI | 54.68 | Force Index | -1278 | EOM | -2754.948195 |
-| VPT | -1477 | NVI | 1022.32 | VWAP | 1086.84 |
-
-### 🕯️ Price Action
-
-| Price Chg % |
-|------------:|
-| -0.0644 |
-
----
-
-## TCS_NS
-
-**Datetime:** `2026-12-31 15:28:00` &nbsp;|&nbsp; **Close:** `2515.50` &nbsp;|&nbsp; **Signal:** 🟢 **BUY**
-
-### 📈 Trend Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 2516.14 | SMA 10 | 2514.68 | SMA 20 | 2512.57 |
-| SMA 50 | 2508.60 | SMA 100 | 2506.46 | SMA 200 | 2506.61 |
-| EMA 5 | 2515.68 | EMA 10 | 2514.73 | EMA 20 | 2512.97 |
-| EMA 50 | 2509.93 | EMA 100 | 2508.03 | EMA 200 | 2506.34 |
-| WMA 10 | 2515.39 | WMA 20 | 2513.89 | MACD | 2.2090 |
-| MACD Signal | 1.9692 | MACD Diff | 0.2397 | ADX | 37.47 |
-| ADX+ | 27.80 | ADX- | 10.04 | Aroon Up | 92.00 |
-| Aroon Down | 4.00 | Aroon Ind | 88.00 | CCI | 98.12 |
-| DPO | -0.77 | Mass Index | 25.19 | Ichimoku A | 2513.83 |
-| Ichimoku B | 2510.65 | Ichimoku Base | 2512.65 | Ichimoku Conv | 2515.00 |
-| PSAR | 2518.30 | STC | 100.00 | TRIX | 0.0115 |
-| Vortex + | 1.15 | Vortex - | 0.72 |  |  |
-
-### 🌡️ Volatility Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 2513.95 | KC Middle | 2512.42 | KC Lower | 2510.88 |
-| DC Upper | 2518.30 | DC Middle | 2513.15 | DC Lower | 2508.00 |
-| ATR | 1.71 | BB Upper | 2517.67 | BB Middle | 2512.57 |
-| BB Lower | 2507.47 | BB %B | 0.7874 | BB Width | 0.4058 |
+| KC Upper | 1076.86 | KC Middle | 1076.22 | KC Lower | 1075.58 |
+| DC Upper | 1077.00 | DC Middle | 1076.05 | DC Lower | 1075.10 |
+| ATR | 0.68 | BB Upper | 1076.70 | BB Middle | 1076.25 |
+| BB Lower | 1075.80 | BB %B | 0.5557 | BB Width | 0.0835 |
 | Ulcer Index | 0.04 |  |  |  |  |
 
 ### ⚡ Momentum Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 59.91 | RSI 14 | 63.77 | RSI 21 | 63.76 |
-| Stoch %K | 69.89 | Stoch %D | 75.27 | ROC | 0.1952 |
-| Williams %R | -30.11 | Awe. Osc. | 5.8277 | KAMA | 2514.45 |
-| PPO | 0.0879 | PVO | 20.3579 | TSI | 37.0115 |
-| Ult. Osc. | 60.96 |  |  |  |  |
+| RSI 7 | 49.90 | RSI 14 | 51.90 | RSI 21 | 52.46 |
+| Stoch %K | 56.25 | Stoch %D | 58.75 | ROC | 0.0093 |
+| Williams %R | -43.75 | Awe. Osc. | 0.2438 | KAMA | 1076.25 |
+| PPO | 0.0116 | PVO | 19.1901 | TSI | 6.5670 |
+| Ult. Osc. | 49.42 |  |  |  |  |
 
 ### 📦 Volume Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | -39630 | CMF | 0.3535 | Acc/Dist | -210104 |
-| MFI | 63.70 | Force Index | 5371 | EOM | -6198.771776 |
-| VPT | 150 | NVI | 980.37 | VWAP | 2514.40 |
+| OBV | 395575 | CMF | -0.0455 | Acc/Dist | -351085 |
+| MFI | 79.19 | Force Index | 336 | EOM | 0.000000 |
+| VPT | -1111 | NVI | 1016.95 | VWAP | 1076.34 |
 
 ### 🕯️ Price Action
 
 | Price Chg % |
 |------------:|
-| -0.0397 |
+| 0.0000 |
+
+---
+
+## TCS_NS
+
+**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `2503.90` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
+
+### 📈 Trend Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| SMA 5 | 2505.36 | SMA 10 | 2505.07 | SMA 20 | 2504.82 |
+| SMA 50 | 2501.48 | SMA 100 | 2496.34 | SMA 200 | 2501.64 |
+| EMA 5 | 2505.13 | EMA 10 | 2505.04 | EMA 20 | 2504.46 |
+| EMA 50 | 2501.88 | EMA 100 | 2500.28 | EMA 200 | 2501.35 |
+| WMA 10 | 2505.19 | WMA 20 | 2504.96 | MACD | 1.0053 |
+| MACD Signal | 1.2226 | MACD Diff | -0.2174 | ADX | 20.56 |
+| ADX+ | 15.73 | ADX- | 23.21 | Aroon Up | 96.00 |
+| Aroon Down | 8.00 | Aroon Ind | 88.00 | CCI | -57.90 |
+| DPO | -0.42 | Mass Index | 24.28 | Ichimoku A | 2504.10 |
+| Ichimoku B | 2499.75 | Ichimoku Base | 2503.55 | Ichimoku Conv | 2504.65 |
+| PSAR | 2503.05 | STC | 4.55 | TRIX | 0.0070 |
+| Vortex + | 0.97 | Vortex - | 0.94 |  |  |
+
+### 🌡️ Volatility Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| KC Upper | 2506.34 | KC Middle | 2504.59 | KC Lower | 2502.84 |
+| DC Upper | 2506.50 | DC Middle | 2504.25 | DC Lower | 2502.00 |
+| ATR | 1.80 | BB Upper | 2506.13 | BB Middle | 2504.82 |
+| BB Lower | 2503.51 | BB %B | 0.1482 | BB Width | 0.1044 |
+| Ulcer Index | 0.04 |  |  |  |  |
+
+### ⚡ Momentum Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| RSI 7 | 39.20 | RSI 14 | 50.21 | RSI 21 | 54.69 |
+| Stoch %K | 29.73 | Stoch %D | 76.58 | ROC | 0.0000 |
+| Williams %R | -70.27 | Awe. Osc. | 1.2156 | KAMA | 2504.61 |
+| PPO | 0.0401 | PVO | -4.3050 | TSI | 23.3848 |
+| Ult. Osc. | 65.92 |  |  |  |  |
+
+### 📦 Volume Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| OBV | 126585 | CMF | 0.4149 | Acc/Dist | -15288 |
+| MFI | 50.92 | Force Index | -917 | EOM | -89299.799455 |
+| VPT | 226 | NVI | 977.29 | VWAP | 2504.66 |
+
+### 🕯️ Price Action
+
+| Price Chg % |
+|------------:|
+| -0.1037 |
 
 ---
 
 ## ITC_NS
 
-**Datetime:** `2026-12-31 15:28:00` &nbsp;|&nbsp; **Close:** `296.10` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
+**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `297.70` &nbsp;|&nbsp; **Signal:** 🔴 **SELL**
 
 ### 📈 Trend Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 296.11 | SMA 10 | 295.99 | SMA 20 | 295.95 |
-| SMA 50 | 295.57 | SMA 100 | 295.32 | SMA 200 | 295.27 |
-| EMA 5 | 296.07 | EMA 10 | 296.03 | EMA 20 | 295.93 |
-| EMA 50 | 295.67 | EMA 100 | 295.48 | EMA 200 | 295.33 |
-| WMA 10 | 296.05 | WMA 20 | 295.99 | MACD | 0.1400 |
-| MACD Signal | 0.1458 | MACD Diff | -0.0058 | ADX | 16.91 |
-| ADX+ | 19.85 | ADX- | 13.88 | Aroon Up | 84.00 |
-| Aroon Down | 28.00 | Aroon Ind | 56.00 | CCI | 96.62 |
-| DPO | -0.10 | Mass Index | 25.80 | Ichimoku A | 295.90 |
-| Ichimoku B | 295.48 | Ichimoku Base | 295.85 | Ichimoku Conv | 295.95 |
-| PSAR | 295.75 | STC | 90.27 | TRIX | 0.0073 |
-| Vortex + | 1.06 | Vortex - | 0.91 |  |  |
+| SMA 5 | 297.93 | SMA 10 | 298.04 | SMA 20 | 297.96 |
+| SMA 50 | 298.19 | SMA 100 | 298.37 | SMA 200 | 298.10 |
+| EMA 5 | 297.91 | EMA 10 | 297.96 | EMA 20 | 298.01 |
+| EMA 50 | 298.14 | EMA 100 | 298.19 | EMA 200 | 298.01 |
+| WMA 10 | 297.97 | WMA 20 | 297.99 | MACD | -0.0645 |
+| MACD Signal | -0.0561 | MACD Diff | -0.0083 | ADX | 27.64 |
+| ADX+ | 7.82 | ADX- | 17.72 | Aroon Up | 0.00 |
+| Aroon Down | 100.00 | Aroon Ind | -100.00 | CCI | -170.13 |
+| DPO | -0.11 | Mass Index | 27.00 | Ichimoku A | 297.95 |
+| Ichimoku B | 298.10 | Ichimoku Base | 297.95 | Ichimoku Conv | 297.95 |
+| PSAR | 298.27 | STC | 86.44 | TRIX | -0.0028 |
+| Vortex + | 0.97 | Vortex - | 0.99 |  |  |
 
 ### 🌡️ Volatility Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 296.12 | KC Middle | 295.93 | KC Lower | 295.75 |
-| DC Upper | 296.25 | DC Middle | 295.85 | DC Lower | 295.45 |
-| ATR | 0.18 | BB Upper | 296.21 | BB Middle | 295.95 |
-| BB Lower | 295.69 | BB %B | 0.7861 | BB Width | 0.1742 |
-| Ulcer Index | 0.05 |  |  |  |  |
+| KC Upper | 298.17 | KC Middle | 297.97 | KC Lower | 297.76 |
+| DC Upper | 298.30 | DC Middle | 297.95 | DC Lower | 297.60 |
+| ATR | 0.21 | BB Upper | 298.26 | BB Middle | 297.96 |
+| BB Lower | 297.67 | BB %B | 0.0485 | BB Width | 0.1970 |
+| Ulcer Index | 0.10 |  |  |  |  |
 
 ### ⚡ Momentum Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 59.39 | RSI 14 | 59.66 | RSI 21 | 59.46 |
-| Stoch %K | 75.00 | Stoch %D | 69.44 | ROC | 0.0338 |
-| Williams %R | -25.00 | Awe. Osc. | 0.3584 | KAMA | 295.77 |
-| PPO | 0.0473 | PVO | 12.0778 | TSI | 19.6574 |
-| Ult. Osc. | 60.04 |  |  |  |  |
+| RSI 7 | 27.28 | RSI 14 | 36.26 | RSI 21 | 38.78 |
+| Stoch %K | 14.29 | Stoch %D | 35.07 | ROC | -0.0839 |
+| Williams %R | -85.71 | Awe. Osc. | -0.0940 | KAMA | 298.03 |
+| PPO | -0.0216 | PVO | 19.2504 | TSI | -10.0220 |
+| Ult. Osc. | 37.07 |  |  |  |  |
 
 ### 📦 Volume Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 15295482 | CMF | 0.2512 | Acc/Dist | 6838009 |
-| MFI | 46.76 | Force Index | -285 | EOM | 6.227526 |
-| VPT | 437 | NVI | 983.86 | VWAP | 296.00 |
+| OBV | 15886417 | CMF | 0.0135 | Acc/Dist | 8423333 |
+| MFI | 42.60 | Force Index | -935 | EOM | -311.256059 |
+| VPT | 1603 | NVI | 986.07 | VWAP | 298.03 |
 
 ### 🕯️ Price Action
 
 | Price Chg % |
 |------------:|
-| 0.0169 |
+| -0.1007 |
 
 ---
 
 ## HINDUNILVR_NS
 
-**Datetime:** `2026-12-31 15:28:00` &nbsp;|&nbsp; **Close:** `2112.00` &nbsp;|&nbsp; **Signal:** 🔴 **SELL**
+**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `2136.80` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
 
 ### 📈 Trend Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 2112.96 | SMA 10 | 2114.18 | SMA 20 | 2115.39 |
-| SMA 50 | 2113.36 | SMA 100 | 2114.53 | SMA 200 | 2114.99 |
-| EMA 5 | 2112.94 | EMA 10 | 2113.85 | EMA 20 | 2114.38 |
-| EMA 50 | 2114.30 | EMA 100 | 2114.53 | EMA 200 | 2115.25 |
-| WMA 10 | 2113.54 | WMA 20 | 2114.69 | MACD | -0.3348 |
-| MACD Signal | 0.2633 | MACD Diff | -0.5980 | ADX | 23.44 |
-| ADX+ | 12.65 | ADX- | 29.63 | Aroon Up | 36.00 |
-| Aroon Down | 96.00 | Aroon Ind | -60.00 | CCI | -153.37 |
-| DPO | 1.91 | Mass Index | 24.56 | Ichimoku A | 2113.50 |
-| Ichimoku B | 2113.50 | Ichimoku Base | 2114.15 | Ichimoku Conv | 2112.85 |
-| PSAR | 2115.80 | STC | 0.10 | TRIX | 0.0027 |
-| Vortex + | 0.74 | Vortex - | 1.14 |  |  |
+| SMA 5 | 2137.90 | SMA 10 | 2138.52 | SMA 20 | 2138.62 |
+| SMA 50 | 2137.10 | SMA 100 | 2134.19 | SMA 200 | 2128.53 |
+| EMA 5 | 2137.89 | EMA 10 | 2138.25 | EMA 20 | 2138.25 |
+| EMA 50 | 2136.99 | EMA 100 | 2134.32 | EMA 200 | 2129.52 |
+| WMA 10 | 2138.07 | WMA 20 | 2138.62 | MACD | 0.2393 |
+| MACD Signal | 0.5675 | MACD Diff | -0.3281 | ADX | 17.30 |
+| ADX+ | 15.33 | ADX- | 21.65 | Aroon Up | 60.00 |
+| Aroon Down | 100.00 | Aroon Ind | -40.00 | CCI | -93.43 |
+| DPO | 2.19 | Mass Index | 27.17 | Ichimoku A | 2138.15 |
+| Ichimoku B | 2137.25 | Ichimoku Base | 2138.15 | Ichimoku Conv | 2138.15 |
+| PSAR | 2140.60 | STC | 2.19 | TRIX | 0.0041 |
+| Vortex + | 0.91 | Vortex - | 0.92 |  |  |
 
 ### 🌡️ Volatility Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 2116.93 | KC Middle | 2115.33 | KC Lower | 2113.73 |
-| DC Upper | 2118.50 | DC Middle | 2114.15 | DC Lower | 2109.80 |
-| ATR | 1.69 | BB Upper | 2118.72 | BB Middle | 2115.39 |
-| BB Lower | 2112.07 | BB %B | -0.0104 | BB Width | 0.3144 |
-| Ulcer Index | 0.15 |  |  |  |  |
+| KC Upper | 2140.58 | KC Middle | 2138.58 | KC Lower | 2136.58 |
+| DC Upper | 2141.50 | DC Middle | 2138.15 | DC Lower | 2134.80 |
+| ATR | 2.12 | BB Upper | 2141.54 | BB Middle | 2138.62 |
+| BB Lower | 2135.69 | BB %B | 0.1893 | BB Width | 0.2731 |
+| Ulcer Index | 0.12 |  |  |  |  |
 
 ### ⚡ Momentum Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 21.45 | RSI 14 | 36.70 | RSI 21 | 41.87 |
-| Stoch %K | 26.83 | Stoch %D | 25.02 | ROC | -0.2126 |
-| Williams %R | -73.17 | Awe. Osc. | -1.3718 | KAMA | 2113.45 |
-| PPO | -0.0158 | PVO | 31.5163 | TSI | -5.7929 |
-| Ult. Osc. | 55.32 |  |  |  |  |
+| RSI 7 | 39.14 | RSI 14 | 45.01 | RSI 21 | 48.14 |
+| Stoch %K | 29.85 | Stoch %D | 43.90 | ROC | -0.1262 |
+| Williams %R | -70.15 | Awe. Osc. | 0.3300 | KAMA | 2138.85 |
+| PPO | 0.0112 | PVO | 0.2049 | TSI | 4.6781 |
+| Ult. Osc. | 49.39 |  |  |  |  |
 
 ### 📦 Volume Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 645106 | CMF | 0.1653 | Acc/Dist | 11335 |
-| MFI | 27.42 | Force Index | -2388 | EOM | 49427.148069 |
-| VPT | 324 | NVI | 995.43 | VWAP | 2114.21 |
+| OBV | 715309 | CMF | 0.1654 | Acc/Dist | 278769 |
+| MFI | 57.94 | Force Index | -1737 | EOM | -208329.181282 |
+| VPT | 482 | NVI | 1000.39 | VWAP | 2139.18 |
 
 ### 🕯️ Price Action
 
 | Price Chg % |
 |------------:|
-| -0.0142 |
+| -0.0514 |
 
 ---
 
 ## SBIN_NS
 
-**Datetime:** `2026-12-31 15:28:00` &nbsp;|&nbsp; **Close:** `1079.30` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
+**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `1070.50` &nbsp;|&nbsp; **Signal:** 🟢 **BUY**
 
 ### 📈 Trend Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 1080.66 | SMA 10 | 1080.62 | SMA 20 | 1080.43 |
-| SMA 50 | 1079.83 | SMA 100 | 1079.46 | SMA 200 | 1077.17 |
-| EMA 5 | 1080.34 | EMA 10 | 1080.49 | EMA 20 | 1080.39 |
-| EMA 50 | 1080.02 | EMA 100 | 1079.30 | EMA 200 | 1077.92 |
-| WMA 10 | 1080.60 | WMA 20 | 1080.54 | MACD | 0.1731 |
-| MACD Signal | 0.2589 | MACD Diff | -0.0857 | ADX | 11.06 |
-| ADX+ | 18.71 | ADX- | 26.21 | Aroon Up | 88.00 |
-| Aroon Down | 4.00 | Aroon Ind | 84.00 | CCI | -96.05 |
-| DPO | -0.23 | Mass Index | 25.35 | Ichimoku A | 1080.45 |
-| Ichimoku B | 1079.95 | Ichimoku Base | 1080.25 | Ichimoku Conv | 1080.65 |
-| PSAR | 1082.00 | STC | 32.83 | TRIX | 0.0036 |
-| Vortex + | 0.90 | Vortex - | 0.98 |  |  |
+| SMA 5 | 1070.80 | SMA 10 | 1070.61 | SMA 20 | 1070.19 |
+| SMA 50 | 1069.94 | SMA 100 | 1069.69 | SMA 200 | 1069.72 |
+| EMA 5 | 1070.74 | EMA 10 | 1070.61 | EMA 20 | 1070.34 |
+| EMA 50 | 1070.02 | EMA 100 | 1069.85 | EMA 200 | 1070.16 |
+| WMA 10 | 1070.71 | WMA 20 | 1070.50 | MACD | 0.3095 |
+| MACD Signal | 0.2521 | MACD Diff | 0.0574 | ADX | 30.25 |
+| ADX+ | 14.70 | ADX- | 7.59 | Aroon Up | 96.00 |
+| Aroon Down | 8.00 | Aroon Ind | 88.00 | CCI | 54.60 |
+| DPO | 0.41 | Mass Index | 26.56 | Ichimoku A | 1070.27 |
+| Ichimoku B | 1069.85 | Ichimoku Base | 1069.85 | Ichimoku Conv | 1070.70 |
+| PSAR | 1069.96 | STC | 99.98 | TRIX | 0.0034 |
+| Vortex + | 1.01 | Vortex - | 0.93 |  |  |
 
 ### 🌡️ Volatility Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 1081.23 | KC Middle | 1080.44 | KC Lower | 1079.65 |
-| DC Upper | 1082.00 | DC Middle | 1080.45 | DC Lower | 1078.90 |
-| ATR | 0.85 | BB Upper | 1081.57 | BB Middle | 1080.43 |
-| BB Lower | 1079.29 | BB %B | 0.0030 | BB Width | 0.2104 |
+| KC Upper | 1070.94 | KC Middle | 1070.11 | KC Lower | 1069.27 |
+| DC Upper | 1071.50 | DC Middle | 1069.95 | DC Lower | 1068.40 |
+| ATR | 0.85 | BB Upper | 1071.56 | BB Middle | 1070.19 |
+| BB Lower | 1068.82 | BB %B | 0.6134 | BB Width | 0.2554 |
+| Ulcer Index | 0.03 |  |  |  |  |
+
+### ⚡ Momentum Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| RSI 7 | 49.69 | RSI 14 | 53.30 | RSI 21 | 53.37 |
+| Stoch %K | 37.50 | Stoch %D | 69.44 | ROC | 0.0000 |
+| Williams %R | -62.50 | Awe. Osc. | 0.7809 | KAMA | 1070.38 |
+| PPO | 0.0289 | PVO | 24.8519 | TSI | 14.7536 |
+| Ult. Osc. | 65.92 |  |  |  |  |
+
+### 📦 Volume Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| OBV | 2607101 | CMF | 0.2345 | Acc/Dist | 1698075 |
+| MFI | 66.21 | Force Index | -4196 | EOM | -333.441646 |
+| VPT | -320 | NVI | 983.60 | VWAP | 1070.50 |
+
+### 🕯️ Price Action
+
+| Price Chg % |
+|------------:|
+| -0.0653 |
+
+---
+
+## BHARTIARTL_NS
+
+**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `1971.70` &nbsp;|&nbsp; **Signal:** 🟢 **BUY**
+
+### 📈 Trend Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| SMA 5 | 1971.54 | SMA 10 | 1970.73 | SMA 20 | 1970.60 |
+| SMA 50 | 1971.67 | SMA 100 | 1970.86 | SMA 200 | 1972.43 |
+| EMA 5 | 1971.54 | EMA 10 | 1971.11 | EMA 20 | 1970.96 |
+| EMA 50 | 1971.19 | EMA 100 | 1971.46 | EMA 200 | 1971.37 |
+| WMA 10 | 1971.18 | WMA 20 | 1970.75 | MACD | 0.0286 |
+| MACD Signal | -0.2596 | MACD Diff | 0.2883 | ADX | 24.16 |
+| ADX+ | 16.52 | ADX- | 15.15 | Aroon Up | 0.00 |
+| Aroon Down | 64.00 | Aroon Ind | -64.00 | CCI | 121.12 |
+| DPO | -0.70 | Mass Index | 25.75 | Ichimoku A | 1970.88 |
+| Ichimoku B | 1971.65 | Ichimoku Base | 1970.90 | Ichimoku Conv | 1970.85 |
+| PSAR | 1969.22 | STC | 96.87 | TRIX | -0.0023 |
+| Vortex + | 1.02 | Vortex - | 0.95 |  |  |
+
+### 🌡️ Volatility Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| KC Upper | 1971.78 | KC Middle | 1970.52 | KC Lower | 1969.27 |
+| DC Upper | 1972.70 | DC Middle | 1970.85 | DC Lower | 1969.00 |
+| ATR | 1.33 | BB Upper | 1972.14 | BB Middle | 1970.60 |
+| BB Lower | 1969.06 | BB %B | 0.8565 | BB Width | 0.1566 |
 | Ulcer Index | 0.07 |  |  |  |  |
 
 ### ⚡ Momentum Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 33.66 | RSI 14 | 42.69 | RSI 21 | 45.78 |
-| Stoch %K | 0.00 | Stoch %D | 32.00 | ROC | -0.1203 |
-| Williams %R | -100.00 | Awe. Osc. | 0.8150 | KAMA | 1080.08 |
-| PPO | 0.0160 | PVO | 8.3873 | TSI | 5.4933 |
-| Ult. Osc. | 34.02 |  |  |  |  |
+| RSI 7 | 61.63 | RSI 14 | 55.46 | RSI 21 | 52.88 |
+| Stoch %K | 72.97 | Stoch %D | 81.08 | ROC | 0.0761 |
+| Williams %R | -27.03 | Awe. Osc. | 0.2565 | KAMA | 1971.25 |
+| PPO | 0.0015 | PVO | 13.4229 | TSI | 0.3760 |
+| Ult. Osc. | 62.01 |  |  |  |  |
 
 ### 📦 Volume Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 2629196 | CMF | -0.1254 | Acc/Dist | 1777488 |
-| MFI | 66.19 | Force Index | -6976 | EOM | -3660.364460 |
-| VPT | 802 | NVI | 978.43 | VWAP | 1080.63 |
+| OBV | 1924749 | CMF | 0.0740 | Acc/Dist | 491989 |
+| MFI | 38.32 | Force Index | 1239 | EOM | -4202.455783 |
+| VPT | 1523 | NVI | 1008.01 | VWAP | 1970.49 |
 
 ### 🕯️ Price Action
 
 | Price Chg % |
 |------------:|
-| -0.1388 |
+| -0.0304 |
 
 ---
 
-## BHARTIARTL_NS
+## KOTAKBANK_NS
 
-**Datetime:** `2026-12-31 15:28:00` &nbsp;|&nbsp; **Close:** `1958.60` &nbsp;|&nbsp; **Signal:** 🟢 **BUY**
+**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `518.50` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
 
 ### 📈 Trend Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 1959.16 | SMA 10 | 1958.45 | SMA 20 | 1958.19 |
-| SMA 50 | 1956.11 | SMA 100 | 1954.62 | SMA 200 | 1950.15 |
-| EMA 5 | 1958.94 | EMA 10 | 1958.66 | EMA 20 | 1958.07 |
-| EMA 50 | 1956.62 | EMA 100 | 1954.60 | EMA 200 | 1951.65 |
-| WMA 10 | 1958.85 | WMA 20 | 1958.46 | MACD | 0.8053 |
-| MACD Signal | 0.7929 | MACD Diff | 0.0124 | ADX | 24.26 |
-| ADX+ | 29.89 | ADX- | 16.06 | Aroon Up | 92.00 |
-| Aroon Down | 4.00 | Aroon Ind | 88.00 | CCI | 90.41 |
-| DPO | -0.10 | Mass Index | 23.51 | Ichimoku A | 1957.83 |
-| Ichimoku B | 1956.10 | Ichimoku Base | 1957.00 | Ichimoku Conv | 1958.65 |
-| PSAR | 1957.15 | STC | 83.73 | TRIX | 0.0060 |
-| Vortex + | 1.00 | Vortex - | 0.89 |  |  |
+| SMA 5 | 518.93 | SMA 10 | 518.84 | SMA 20 | 518.51 |
+| SMA 50 | 518.13 | SMA 100 | 517.93 | SMA 200 | 519.72 |
+| EMA 5 | 518.84 | EMA 10 | 518.78 | EMA 20 | 518.58 |
+| EMA 50 | 518.30 | EMA 100 | 518.48 | EMA 200 | 518.93 |
+| WMA 10 | 518.86 | WMA 20 | 518.71 | MACD | 0.2528 |
+| MACD Signal | 0.2382 | MACD Diff | 0.0146 | ADX | 22.66 |
+| ADX+ | 15.77 | ADX- | 17.67 | Aroon Up | 96.00 |
+| Aroon Down | 12.00 | Aroon Ind | 84.00 | CCI | 38.52 |
+| DPO | 0.24 | Mass Index | 26.77 | Ichimoku A | 518.55 |
+| Ichimoku B | 518.27 | Ichimoku Base | 518.35 | Ichimoku Conv | 518.75 |
+| PSAR | 519.30 | STC | 50.00 | TRIX | 0.0067 |
+| Vortex + | 1.06 | Vortex - | 0.86 |  |  |
 
 ### 🌡️ Volatility Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 1959.08 | KC Middle | 1958.23 | KC Lower | 1957.37 |
-| DC Upper | 1960.50 | DC Middle | 1958.25 | DC Lower | 1956.00 |
-| ATR | 1.03 | BB Upper | 1959.88 | BB Middle | 1958.19 |
-| BB Lower | 1956.51 | BB %B | 0.6200 | BB Width | 0.1723 |
+| KC Upper | 518.86 | KC Middle | 518.45 | KC Lower | 518.04 |
+| DC Upper | 519.30 | DC Middle | 518.45 | DC Lower | 517.60 |
+| ATR | 0.43 | BB Upper | 519.37 | BB Middle | 518.51 |
+| BB Lower | 517.65 | BB %B | 0.4942 | BB Width | 0.3324 |
 | Ulcer Index | 0.05 |  |  |  |  |
 
 ### ⚡ Momentum Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 51.70 | RSI 14 | 55.89 | RSI 21 | 56.32 |
-| Stoch %K | 48.65 | Stoch %D | 61.26 | ROC | 0.0204 |
-| Williams %R | -51.35 | Awe. Osc. | 2.3141 | KAMA | 1957.44 |
-| PPO | 0.0411 | PVO | 14.5996 | TSI | 18.8630 |
-| Ult. Osc. | 43.71 |  |  |  |  |
+| RSI 7 | 41.57 | RSI 14 | 50.73 | RSI 21 | 52.70 |
+| Stoch %K | 38.46 | Stoch %D | 76.15 | ROC | 0.0193 |
+| Williams %R | -61.54 | Awe. Osc. | 0.6875 | KAMA | 518.79 |
+| PPO | 0.0487 | PVO | 1.6863 | TSI | 27.5155 |
+| Ult. Osc. | 65.21 |  |  |  |  |
 
 ### 📦 Volume Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 1909617 | CMF | -0.1569 | Acc/Dist | 728136 |
-| MFI | 39.73 | Force Index | -2682 | EOM | -2254.494875 |
-| VPT | 2809 | NVI | 1002.88 | VWAP | 1958.33 |
+| OBV | 1165660 | CMF | 0.3745 | Acc/Dist | 2844388 |
+| MFI | 77.42 | Force Index | 26 | EOM | -1352.548900 |
+| VPT | 366 | NVI | 991.78 | VWAP | 518.66 |
+
+### 🕯️ Price Action
+
+| Price Chg % |
+|------------:|
+| -0.1252 |
+
+---
+
+## LT_NS
+
+**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `4205.50` &nbsp;|&nbsp; **Signal:** 🔴 **SELL**
+
+### 📈 Trend Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| SMA 5 | 4206.64 | SMA 10 | 4208.16 | SMA 20 | 4209.80 |
+| SMA 50 | 4210.25 | SMA 100 | 4206.82 | SMA 200 | 4210.73 |
+| EMA 5 | 4206.97 | EMA 10 | 4207.96 | EMA 20 | 4209.04 |
+| EMA 50 | 4209.36 | EMA 100 | 4209.03 | EMA 200 | 4207.68 |
+| WMA 10 | 4207.36 | WMA 20 | 4208.92 | MACD | -1.0451 |
+| MACD Signal | -0.4877 | MACD Diff | -0.5574 | ADX | 23.93 |
+| ADX+ | 11.37 | ADX- | 32.05 | Aroon Up | 48.00 |
+| Aroon Down | 100.00 | Aroon Ind | -52.00 | CCI | -173.88 |
+| DPO | 2.20 | Mass Index | 26.50 | Ichimoku A | 4207.25 |
+| Ichimoku B | 4207.90 | Ichimoku Base | 4207.60 | Ichimoku Conv | 4206.90 |
+| PSAR | 4211.40 | STC | 0.51 | TRIX | -0.0016 |
+| Vortex + | 0.68 | Vortex - | 1.11 |  |  |
+
+### 🌡️ Volatility Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| KC Upper | 4211.82 | KC Middle | 4209.79 | KC Lower | 4207.76 |
+| DC Upper | 4213.10 | DC Middle | 4207.60 | DC Lower | 4202.10 |
+| ATR | 2.12 | BB Upper | 4214.20 | BB Middle | 4209.80 |
+| BB Lower | 4205.40 | BB %B | 0.0116 | BB Width | 0.2091 |
+| Ulcer Index | 0.10 |  |  |  |  |
+
+### ⚡ Momentum Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| RSI 7 | 32.69 | RSI 14 | 37.05 | RSI 21 | 41.08 |
+| Stoch %K | 30.91 | Stoch %D | 24.27 | ROC | -0.1685 |
+| Williams %R | -69.09 | Awe. Osc. | -3.4791 | KAMA | 4207.67 |
+| PPO | -0.0248 | PVO | 6.8549 | TSI | -15.9828 |
+| Ult. Osc. | 48.09 |  |  |  |  |
+
+### 📦 Volume Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| OBV | 363596 | CMF | -0.0408 | Acc/Dist | 196974 |
+| MFI | 20.27 | Force Index | -3432 | EOM | -301281.868215 |
+| VPT | -55 | NVI | 977.35 | VWAP | 4209.19 |
+
+### 🕯️ Price Action
+
+| Price Chg % |
+|------------:|
+| -0.0737 |
+
+---
+
+## AXISBANK_NS
+
+**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `1423.80` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
+
+### 📈 Trend Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| SMA 5 | 1424.00 | SMA 10 | 1423.91 | SMA 20 | 1423.41 |
+| SMA 50 | 1420.96 | SMA 100 | 1417.75 | SMA 200 | 1419.29 |
+| EMA 5 | 1424.00 | EMA 10 | 1423.86 | EMA 20 | 1423.30 |
+| EMA 50 | 1421.35 | EMA 100 | 1419.80 | EMA 200 | 1418.33 |
+| WMA 10 | 1424.02 | WMA 20 | 1423.71 | MACD | 0.8747 |
+| MACD Signal | 1.0022 | MACD Diff | -0.1275 | ADX | 29.80 |
+| ADX+ | 21.47 | ADX- | 15.77 | Aroon Up | 80.00 |
+| Aroon Down | 8.00 | Aroon Ind | 72.00 | CCI | 57.37 |
+| DPO | 0.18 | Mass Index | 24.32 | Ichimoku A | 1423.23 |
+| Ichimoku B | 1420.05 | Ichimoku Base | 1422.70 | Ichimoku Conv | 1423.75 |
+| PSAR | 1422.14 | STC | 4.18 | TRIX | 0.0103 |
+| Vortex + | 1.10 | Vortex - | 0.88 |  |  |
+
+### 🌡️ Volatility Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| KC Upper | 1424.51 | KC Middle | 1423.24 | KC Lower | 1421.97 |
+| DC Upper | 1425.00 | DC Middle | 1423.05 | DC Lower | 1421.10 |
+| ATR | 1.38 | BB Upper | 1424.87 | BB Middle | 1423.41 |
+| BB Lower | 1421.96 | BB %B | 0.6319 | BB Width | 0.2050 |
+| Ulcer Index | 0.04 |  |  |  |  |
+
+### ⚡ Momentum Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| RSI 7 | 51.24 | RSI 14 | 56.58 | RSI 21 | 58.29 |
+| Stoch %K | 69.23 | Stoch %D | 78.63 | ROC | 0.0281 |
+| Williams %R | -30.77 | Awe. Osc. | 1.5897 | KAMA | 1422.68 |
+| PPO | 0.0615 | PVO | -12.6361 | TSI | 21.6362 |
+| Ult. Osc. | 66.54 |  |  |  |  |
+
+### 📦 Volume Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| OBV | 1175382 | CMF | 0.4670 | Acc/Dist | 199487 |
+| MFI | 59.57 | Force Index | 1894 | EOM | -9079.398651 |
+| VPT | 874 | NVI | 999.47 | VWAP | 1423.54 |
+
+### 🕯️ Price Action
+
+| Price Chg % |
+|------------:|
+| -0.0281 |
+
+---
+
+## BAJFINANCE_NS
+
+**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `1104.00` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
+
+### 📈 Trend Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| SMA 5 | 1103.82 | SMA 10 | 1104.17 | SMA 20 | 1104.31 |
+| SMA 50 | 1102.95 | SMA 100 | 1101.19 | SMA 200 | 1100.13 |
+| EMA 5 | 1104.00 | EMA 10 | 1104.12 | EMA 20 | 1104.13 |
+| EMA 50 | 1103.23 | EMA 100 | 1101.93 | EMA 200 | 1100.18 |
+| WMA 10 | 1103.94 | WMA 20 | 1104.29 | MACD | 0.1620 |
+| MACD Signal | 0.3648 | MACD Diff | -0.2029 | ADX | 21.55 |
+| ADX+ | 21.10 | ADX- | 18.74 | Aroon Up | 16.00 |
+| Aroon Down | 84.00 | Aroon Ind | -68.00 | CCI | -33.51 |
+| DPO | 1.89 | Mass Index | 24.35 | Ichimoku A | 1104.70 |
+| Ichimoku B | 1103.05 | Ichimoku Base | 1104.90 | Ichimoku Conv | 1104.50 |
+| PSAR | 1105.72 | STC | 1.06 | TRIX | 0.0051 |
+| Vortex + | 1.05 | Vortex - | 0.85 |  |  |
+
+### 🌡️ Volatility Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| KC Upper | 1105.29 | KC Middle | 1104.31 | KC Lower | 1103.34 |
+| DC Upper | 1106.40 | DC Middle | 1104.70 | DC Lower | 1103.00 |
+| ATR | 1.19 | BB Upper | 1106.15 | BB Middle | 1104.31 |
+| BB Lower | 1102.47 | BB %B | 0.4160 | BB Width | 0.3341 |
+| Ulcer Index | 0.18 |  |  |  |  |
+
+### ⚡ Momentum Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| RSI 7 | 47.09 | RSI 14 | 50.25 | RSI 21 | 52.15 |
+| Stoch %K | 29.41 | Stoch %D | 32.35 | ROC | -0.1176 |
+| Williams %R | -70.59 | Awe. Osc. | 0.0082 | KAMA | 1104.52 |
+| PPO | 0.0147 | PVO | 22.0943 | TSI | 4.0138 |
+| Ult. Osc. | 45.89 |  |  |  |  |
+
+### 📦 Volume Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| OBV | 1769645 | CMF | -0.0977 | Acc/Dist | 472668 |
+| MFI | 52.25 | Force Index | -1119 | EOM | -3013.264655 |
+| VPT | 222 | NVI | 1011.76 | VWAP | 1104.14 |
+
+### 🕯️ Price Action
+
+| Price Chg % |
+|------------:|
+| -0.0181 |
+
+---
+
+## ASIANPAINT_NS
+
+**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `2451.50` &nbsp;|&nbsp; **Signal:** 🔴 **SELL**
+
+### 📈 Trend Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| SMA 5 | 2452.22 | SMA 10 | 2452.55 | SMA 20 | 2452.94 |
+| SMA 50 | 2453.85 | SMA 100 | 2453.42 | SMA 200 | 2454.13 |
+| EMA 5 | 2452.18 | EMA 10 | 2452.49 | EMA 20 | 2452.90 |
+| EMA 50 | 2453.37 | EMA 100 | 2453.55 | EMA 200 | 2453.67 |
+| WMA 10 | 2452.36 | WMA 20 | 2452.71 | MACD | -0.4799 |
+| MACD Signal | -0.3771 | MACD Diff | -0.1028 | ADX | 36.88 |
+| ADX+ | 12.49 | ADX- | 21.77 | Aroon Up | 0.00 |
+| Aroon Down | 72.00 | Aroon Ind | -72.00 | CCI | -182.08 |
+| DPO | 0.37 | Mass Index | 25.69 | Ichimoku A | 2453.05 |
+| Ichimoku B | 2453.30 | Ichimoku Base | 2453.20 | Ichimoku Conv | 2452.90 |
+| PSAR | 2454.40 | STC | 1.72 | TRIX | -0.0023 |
+| Vortex + | 0.87 | Vortex - | 1.03 |  |  |
+
+### 🌡️ Volatility Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| KC Upper | 2453.99 | KC Middle | 2452.88 | KC Lower | 2451.78 |
+| DC Upper | 2454.40 | DC Middle | 2452.90 | DC Lower | 2451.40 |
+| ATR | 1.15 | BB Upper | 2454.29 | BB Middle | 2452.94 |
+| BB Lower | 2451.58 | BB %B | -0.0294 | BB Width | 0.1105 |
+| Ulcer Index | 0.06 |  |  |  |  |
+
+### ⚡ Momentum Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| RSI 7 | 33.88 | RSI 14 | 38.73 | RSI 21 | 41.10 |
+| Stoch %K | 3.34 | Stoch %D | 25.56 | ROC | -0.0652 |
+| Williams %R | -96.66 | Awe. Osc. | -0.8474 | KAMA | 2453.50 |
+| PPO | -0.0196 | PVO | 28.4275 | TSI | -13.3768 |
+| Ult. Osc. | 47.56 |  |  |  |  |
+
+### 📦 Volume Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| OBV | 225432 | CMF | 0.0551 | Acc/Dist | 245095 |
+| MFI | 37.80 | Force Index | -471 | EOM | -23582.346534 |
+| VPT | 91 | NVI | 955.01 | VWAP | 2452.69 |
 
 ### 🕯️ Price Action
 
@@ -552,453 +837,54 @@ Last updated: 2026-12-31 23:28:21 IST
 
 ---
 
-## KOTAKBANK_NS
-
-**Datetime:** `2026-12-31 15:28:00` &nbsp;|&nbsp; **Close:** `518.70` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
-
-### 📈 Trend Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 518.78 | SMA 10 | 518.85 | SMA 20 | 518.74 |
-| SMA 50 | 517.73 | SMA 100 | 517.02 | SMA 200 | 516.00 |
-| EMA 5 | 518.72 | EMA 10 | 518.76 | EMA 20 | 518.62 |
-| EMA 50 | 517.98 | EMA 100 | 517.25 | EMA 200 | 516.33 |
-| WMA 10 | 518.79 | WMA 20 | 518.80 | MACD | 0.2663 |
-| MACD Signal | 0.3642 | MACD Diff | -0.0980 | ADX | 26.16 |
-| ADX+ | 17.97 | ADX- | 18.11 | Aroon Up | 84.00 |
-| Aroon Down | 0.00 | Aroon Ind | 84.00 | CCI | -0.77 |
-| DPO | 0.06 | Mass Index | 24.37 | Ichimoku A | 518.61 |
-| Ichimoku B | 517.60 | Ichimoku Base | 518.42 | Ichimoku Conv | 518.80 |
-| PSAR | 519.25 | STC | 2.34 | TRIX | 0.0108 |
-| Vortex + | 0.88 | Vortex - | 0.84 |  |  |
-
-### 🌡️ Volatility Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 519.12 | KC Middle | 518.75 | KC Lower | 518.39 |
-| DC Upper | 519.30 | DC Middle | 518.70 | DC Lower | 518.10 |
-| ATR | 0.44 | BB Upper | 519.24 | BB Middle | 518.74 |
-| BB Lower | 518.24 | BB %B | 0.4604 | BB Width | 0.1945 |
-| Ulcer Index | 0.07 |  |  |  |  |
-
-### ⚡ Momentum Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 48.67 | RSI 14 | 53.74 | RSI 21 | 55.44 |
-| Stoch %K | 40.00 | Stoch %D | 30.53 | ROC | 0.0096 |
-| Williams %R | -60.00 | Awe. Osc. | 0.6641 | KAMA | 518.35 |
-| PPO | 0.0514 | PVO | 7.8139 | TSI | 14.7536 |
-| Ult. Osc. | 44.01 |  |  |  |  |
-
-### 📦 Volume Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| OBV | 322317 | CMF | 0.0242 | Acc/Dist | 2247544 |
-| MFI | 45.70 | Force Index | -2247 | EOM | 142.800709 |
-| VPT | -1204 | NVI | 998.34 | VWAP | 518.84 |
-
-### 🕯️ Price Action
-
-| Price Chg % |
-|------------:|
-| 0.0386 |
-
----
-
-## LT_NS
-
-**Datetime:** `2026-12-31 15:28:00` &nbsp;|&nbsp; **Close:** `4188.70` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
-
-### 📈 Trend Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 4188.54 | SMA 10 | 4188.51 | SMA 20 | 4188.51 |
-| SMA 50 | 4186.69 | SMA 100 | 4180.82 | SMA 200 | 4168.56 |
-| EMA 5 | 4188.87 | EMA 10 | 4188.73 | EMA 20 | 4188.26 |
-| EMA 50 | 4185.97 | EMA 100 | 4180.93 | EMA 200 | 4173.63 |
-| WMA 10 | 4188.62 | WMA 20 | 4188.87 | MACD | 0.7678 |
-| MACD Signal | 0.9194 | MACD Diff | -0.1516 | ADX | 11.21 |
-| ADX+ | 25.89 | ADX- | 26.81 | Aroon Up | 52.00 |
-| Aroon Down | 28.00 | Aroon Ind | 24.00 | CCI | 26.24 |
-| DPO | 2.39 | Mass Index | 25.57 | Ichimoku A | 4188.80 |
-| Ichimoku B | 4186.40 | Ichimoku Base | 4188.30 | Ichimoku Conv | 4189.30 |
-| PSAR | 4192.74 | STC | 2.46 | TRIX | 0.0032 |
-| Vortex + | 0.90 | Vortex - | 0.83 |  |  |
-
-### 🌡️ Volatility Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 4190.47 | KC Middle | 4188.49 | KC Lower | 4186.51 |
-| DC Upper | 4194.30 | DC Middle | 4188.30 | DC Lower | 4182.30 |
-| ATR | 2.14 | BB Upper | 4192.69 | BB Middle | 4188.51 |
-| BB Lower | 4184.33 | BB %B | 0.5228 | BB Width | 0.1996 |
-| Ulcer Index | 0.10 |  |  |  |  |
-
-### ⚡ Momentum Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 50.48 | RSI 14 | 52.50 | RSI 21 | 53.65 |
-| Stoch %K | 23.29 | Stoch %D | 27.86 | ROC | -0.1073 |
-| Williams %R | -76.71 | Awe. Osc. | 1.3639 | KAMA | 4187.19 |
-| PPO | 0.0183 | PVO | 1.2908 | TSI | 8.3851 |
-| Ult. Osc. | 49.74 |  |  |  |  |
-
-### 📦 Volume Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| OBV | 239315 | CMF | 0.0744 | Acc/Dist | 59049 |
-| MFI | 46.75 | Force Index | -671 | EOM | -48711.705677 |
-| VPT | -162 | NVI | 975.34 | VWAP | 4189.61 |
-
-### 🕯️ Price Action
-
-| Price Chg % |
-|------------:|
-| -0.0549 |
-
----
-
-## AXISBANK_NS
-
-**Datetime:** `2026-12-31 15:28:00` &nbsp;|&nbsp; **Close:** `1395.80` &nbsp;|&nbsp; **Signal:** 🔴 **SELL**
-
-### 📈 Trend Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 1396.56 | SMA 10 | 1397.31 | SMA 20 | 1397.77 |
-| SMA 50 | 1396.12 | SMA 100 | 1395.63 | SMA 200 | 1395.09 |
-| EMA 5 | 1396.55 | EMA 10 | 1397.02 | EMA 20 | 1397.19 |
-| EMA 50 | 1396.58 | EMA 100 | 1395.94 | EMA 200 | 1395.02 |
-| WMA 10 | 1396.87 | WMA 20 | 1397.47 | MACD | 0.0316 |
-| MACD Signal | 0.4054 | MACD Diff | -0.3738 | ADX | 26.88 |
-| ADX+ | 13.05 | ADX- | 18.17 | Aroon Up | 60.00 |
-| Aroon Down | 4.00 | Aroon Ind | 56.00 | CCI | -189.10 |
-| DPO | 0.73 | Mass Index | 27.43 | Ichimoku A | 1397.08 |
-| Ichimoku B | 1396.20 | Ichimoku Base | 1396.95 | Ichimoku Conv | 1397.20 |
-| PSAR | 1398.39 | STC | 0.20 | TRIX | 0.0049 |
-| Vortex + | 0.84 | Vortex - | 1.14 |  |  |
-
-### 🌡️ Volatility Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 1399.02 | KC Middle | 1397.83 | KC Lower | 1396.65 |
-| DC Upper | 1399.50 | DC Middle | 1397.40 | DC Lower | 1395.30 |
-| ATR | 1.19 | BB Upper | 1399.53 | BB Middle | 1397.77 |
-| BB Lower | 1396.00 | BB %B | -0.0554 | BB Width | 0.2531 |
-| Ulcer Index | 0.13 |  |  |  |  |
-
-### ⚡ Momentum Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 32.59 | RSI 14 | 42.22 | RSI 21 | 46.03 |
-| Stoch %K | 11.90 | Stoch %D | 12.89 | ROC | -0.2002 |
-| Williams %R | -88.10 | Awe. Osc. | -0.2753 | KAMA | 1396.94 |
-| PPO | 0.0023 | PVO | 10.8546 | TSI | 1.1892 |
-| Ult. Osc. | 40.01 |  |  |  |  |
-
-### 📦 Volume Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| OBV | 727908 | CMF | -0.1664 | Acc/Dist | -588736 |
-| MFI | 43.11 | Force Index | -5096 | EOM | -1882.347393 |
-| VPT | -343 | NVI | 990.65 | VWAP | 1397.66 |
-
-### 🕯️ Price Action
-
-| Price Chg % |
-|------------:|
-| -0.0358 |
-
----
-
-## BAJFINANCE_NS
-
-**Datetime:** `2026-12-31 15:28:00` &nbsp;|&nbsp; **Close:** `1098.70` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
-
-### 📈 Trend Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 1098.18 | SMA 10 | 1098.58 | SMA 20 | 1097.94 |
-| SMA 50 | 1094.78 | SMA 100 | 1093.61 | SMA 200 | 1092.22 |
-| EMA 5 | 1098.42 | EMA 10 | 1098.27 | EMA 20 | 1097.66 |
-| EMA 50 | 1095.84 | EMA 100 | 1094.35 | EMA 200 | 1092.56 |
-| WMA 10 | 1098.34 | WMA 20 | 1098.24 | MACD | 0.9719 |
-| MACD Signal | 1.1511 | MACD Diff | -0.1792 | ADX | 25.45 |
-| ADX+ | 35.27 | ADX- | 22.53 | Aroon Up | 64.00 |
-| Aroon Down | 0.00 | Aroon Ind | 64.00 | CCI | 82.29 |
-| DPO | -0.04 | Mass Index | 25.80 | Ichimoku A | 1097.42 |
-| Ichimoku B | 1095.10 | Ichimoku Base | 1096.75 | Ichimoku Conv | 1098.10 |
-| PSAR | 1096.10 | STC | 0.78 | TRIX | 0.0162 |
-| Vortex + | 1.09 | Vortex - | 0.77 |  |  |
-
-### 🌡️ Volatility Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 1098.79 | KC Middle | 1097.88 | KC Lower | 1096.97 |
-| DC Upper | 1100.10 | DC Middle | 1097.95 | DC Lower | 1095.80 |
-| ATR | 1.00 | BB Upper | 1100.05 | BB Middle | 1097.94 |
-| BB Lower | 1095.83 | BB %B | 0.6798 | BB Width | 0.3849 |
-| Ulcer Index | 0.13 |  |  |  |  |
-
-### ⚡ Momentum Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 60.86 | RSI 14 | 62.30 | RSI 21 | 62.23 |
-| Stoch %K | 65.00 | Stoch %D | 61.67 | ROC | 0.1550 |
-| Williams %R | -35.00 | Awe. Osc. | 1.9185 | KAMA | 1098.56 |
-| PPO | 0.0886 | PVO | 8.3613 | TSI | 26.4831 |
-| Ult. Osc. | 54.63 |  |  |  |  |
-
-### 📦 Volume Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| OBV | 1788566 | CMF | 0.2558 | Acc/Dist | 147059 |
-| MFI | 61.17 | Force Index | -518 | EOM | 4112.675548 |
-| VPT | -589 | NVI | 1016.49 | VWAP | 1098.17 |
-
-### 🕯️ Price Action
-
-| Price Chg % |
-|------------:|
-| 0.0000 |
-
----
-
-## ASIANPAINT_NS
-
-**Datetime:** `2026-12-31 15:28:00` &nbsp;|&nbsp; **Close:** `2454.90` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
-
-### 📈 Trend Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 2456.78 | SMA 10 | 2456.65 | SMA 20 | 2456.93 |
-| SMA 50 | 2454.42 | SMA 100 | 2456.30 | SMA 200 | 2457.39 |
-| EMA 5 | 2456.32 | EMA 10 | 2456.55 | EMA 20 | 2456.34 |
-| EMA 50 | 2455.71 | EMA 100 | 2455.97 | EMA 200 | 2454.29 |
-| WMA 10 | 2456.59 | WMA 20 | 2456.76 | MACD | 0.4447 |
-| MACD Signal | 0.6981 | MACD Diff | -0.2535 | ADX | 17.58 |
-| ADX+ | 19.46 | ADX- | 37.78 | Aroon Up | 48.00 |
-| Aroon Down | 100.00 | Aroon Ind | -52.00 | CCI | -249.95 |
-| DPO | 0.18 | Mass Index | 25.23 | Ichimoku A | 2455.28 |
-| Ichimoku B | 2454.30 | Ichimoku Base | 2455.40 | Ichimoku Conv | 2455.15 |
-| PSAR | 2458.10 | STC | 34.75 | TRIX | 0.0047 |
-| Vortex + | 0.69 | Vortex - | 0.98 |  |  |
-
-### 🌡️ Volatility Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 2458.04 | KC Middle | 2456.92 | KC Lower | 2455.80 |
-| DC Upper | 2458.60 | DC Middle | 2455.40 | DC Lower | 2452.20 |
-| ATR | 1.39 | BB Upper | 2458.57 | BB Middle | 2456.93 |
-| BB Lower | 2455.28 | BB %B | -0.1154 | BB Width | 0.1339 |
-| Ulcer Index | 0.07 |  |  |  |  |
-
-### ⚡ Momentum Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 34.79 | RSI 14 | 44.19 | RSI 21 | 47.04 |
-| Stoch %K | 42.19 | Stoch %D | 47.40 | ROC | -0.1099 |
-| Williams %R | -57.81 | Awe. Osc. | 1.3415 | KAMA | 2456.65 |
-| PPO | 0.0181 | PVO | 12.7614 | TSI | 9.7397 |
-| Ult. Osc. | 48.98 |  |  |  |  |
-
-### 📦 Volume Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| OBV | 155906 | CMF | 0.0490 | Acc/Dist | 211091 |
-| MFI | 49.09 | Force Index | -1370 | EOM | -313216.005509 |
-| VPT | -2 | NVI | 974.70 | VWAP | 2456.79 |
-
-### 🕯️ Price Action
-
-| Price Chg % |
-|------------:|
-| -0.0895 |
-
----
-
 ## MARUTI_NS
 
-**Datetime:** `2026-12-31 15:28:00` &nbsp;|&nbsp; **Close:** `12922.00` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
+**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `13027.00` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
 
 ### 📈 Trend Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 12935.20 | SMA 10 | 12943.40 | SMA 20 | 12944.85 |
-| SMA 50 | 12936.84 | SMA 100 | 12913.53 | SMA 200 | 12877.53 |
-| EMA 5 | 12934.84 | EMA 10 | 12939.64 | EMA 20 | 12941.55 |
-| EMA 50 | 12934.33 | EMA 100 | 12916.80 | EMA 200 | 12894.00 |
-| WMA 10 | 12939.18 | WMA 20 | 12943.33 | MACD | -0.3864 |
-| MACD Signal | 2.7753 | MACD Diff | -3.1618 | ADX | 17.67 |
-| ADX+ | 11.41 | ADX- | 28.69 | Aroon Up | 72.00 |
-| Aroon Down | 100.00 | Aroon Ind | -28.00 | CCI | -278.91 |
-| DPO | -0.85 | Mass Index | 25.93 | Ichimoku A | 12934.00 |
-| Ichimoku B | 12934.00 | Ichimoku Base | 12934.00 | Ichimoku Conv | 12934.00 |
-| PSAR | 12956.74 | STC | 3.82 | TRIX | 0.0033 |
-| Vortex + | 0.82 | Vortex - | 1.01 |  |  |
+| SMA 5 | 13029.40 | SMA 10 | 13033.30 | SMA 20 | 13031.10 |
+| SMA 50 | 13037.00 | SMA 100 | 13003.67 | SMA 200 | 13030.81 |
+| EMA 5 | 13029.29 | EMA 10 | 13031.48 | EMA 20 | 13033.27 |
+| EMA 50 | 13029.83 | EMA 100 | 13022.55 | EMA 200 | 13018.40 |
+| WMA 10 | 13031.45 | WMA 20 | 13032.45 | MACD | -1.5373 |
+| MACD Signal | -0.4743 | MACD Diff | -1.0630 | ADX | 14.92 |
+| ADX+ | 16.76 | ADX- | 23.70 | Aroon Up | 56.00 |
+| Aroon Down | 28.00 | Aroon Ind | 28.00 | CCI | -70.01 |
+| DPO | 13.90 | Mass Index | 23.98 | Ichimoku A | 13033.25 |
+| Ichimoku B | 13035.50 | Ichimoku Base | 13033.50 | Ichimoku Conv | 13033.00 |
+| PSAR | 13055.42 | STC | 0.88 | TRIX | -0.0010 |
+| Vortex + | 0.97 | Vortex - | 0.99 |  |  |
 
 ### 🌡️ Volatility Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 12955.82 | KC Middle | 12944.52 | KC Lower | 12933.22 |
-| DC Upper | 12960.00 | DC Middle | 12934.00 | DC Lower | 12908.00 |
-| ATR | 12.25 | BB Upper | 12960.68 | BB Middle | 12944.85 |
-| BB Lower | 12929.02 | BB %B | -0.2218 | BB Width | 0.2445 |
+| KC Upper | 13044.13 | KC Middle | 13031.88 | KC Lower | 13019.63 |
+| DC Upper | 13057.00 | DC Middle | 13033.50 | DC Lower | 13010.00 |
+| ATR | 11.94 | BB Upper | 13047.57 | BB Middle | 13031.10 |
+| BB Lower | 13014.63 | BB %B | 0.3755 | BB Width | 0.2527 |
 | Ulcer Index | 0.11 |  |  |  |  |
 
 ### ⚡ Momentum Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 30.58 | RSI 14 | 38.52 | RSI 21 | 43.38 |
-| Stoch %K | 26.92 | Stoch %D | 23.92 | ROC | -0.2008 |
-| Williams %R | -73.08 | Awe. Osc. | -2.4294 | KAMA | 12938.11 |
-| PPO | -0.0030 | PVO | 41.2460 | TSI | -0.7746 |
-| Ult. Osc. | 40.89 |  |  |  |  |
+| RSI 7 | 38.55 | RSI 14 | 45.12 | RSI 21 | 47.97 |
+| Stoch %K | 25.00 | Stoch %D | 25.00 | ROC | -0.1074 |
+| Williams %R | -75.00 | Awe. Osc. | -6.9176 | KAMA | 13028.20 |
+| PPO | -0.0118 | PVO | 8.4795 | TSI | -3.5410 |
+| Ult. Osc. | 45.65 |  |  |  |  |
 
 ### 📦 Volume Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 4463 | CMF | -0.0862 | Acc/Dist | -97445 |
-| MFI | 17.80 | Force Index | -14762 | EOM | -9181141.439206 |
-| VPT | -27 | NVI | 961.14 | VWAP | 12939.45 |
-
-### 🕯️ Price Action
-
-| Price Chg % |
-|------------:|
-| -0.1700 |
-
----
-
-## SUNPHARMA_NS
-
-**Datetime:** `2026-12-31 15:28:00` &nbsp;|&nbsp; **Close:** `2138.50` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
-
-### 📈 Trend Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 2139.48 | SMA 10 | 2139.44 | SMA 20 | 2138.08 |
-| SMA 50 | 2137.12 | SMA 100 | 2137.30 | SMA 200 | 2132.96 |
-| EMA 5 | 2138.95 | EMA 10 | 2138.99 | EMA 20 | 2138.47 |
-| EMA 50 | 2137.68 | EMA 100 | 2136.62 | EMA 200 | 2134.97 |
-| WMA 10 | 2139.41 | WMA 20 | 2138.80 | MACD | 0.6683 |
-| MACD Signal | 0.6886 | MACD Diff | -0.0203 | ADX | 19.67 |
-| ADX+ | 27.45 | ADX- | 32.09 | Aroon Up | 84.00 |
-| Aroon Down | 36.00 | Aroon Ind | 48.00 | CCI | 4.78 |
-| DPO | -1.08 | Mass Index | 25.98 | Ichimoku A | 2139.48 |
-| Ichimoku B | 2138.40 | Ichimoku Base | 2139.05 | Ichimoku Conv | 2139.90 |
-| PSAR | 2142.40 | STC | 54.52 | TRIX | 0.0047 |
-| Vortex + | 1.10 | Vortex - | 0.85 |  |  |
-
-### 🌡️ Volatility Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 2139.05 | KC Middle | 2138.00 | KC Lower | 2136.95 |
-| DC Upper | 2142.50 | DC Middle | 2139.05 | DC Lower | 2135.60 |
-| ATR | 1.20 | BB Upper | 2141.84 | BB Middle | 2138.08 |
-| BB Lower | 2134.33 | BB %B | 0.5553 | BB Width | 0.3512 |
-| Ulcer Index | 0.10 |  |  |  |  |
-
-### ⚡ Momentum Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 47.28 | RSI 14 | 51.38 | RSI 21 | 52.07 |
-| Stoch %K | 38.46 | Stoch %D | 34.03 | ROC | 0.0515 |
-| Williams %R | -61.54 | Awe. Osc. | 2.2774 | KAMA | 2139.35 |
-| PPO | 0.0313 | PVO | 15.1588 | TSI | 12.8098 |
-| Ult. Osc. | 57.70 |  |  |  |  |
-
-### 📦 Volume Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| OBV | 715853 | CMF | 0.1601 | Acc/Dist | 605442 |
-| MFI | 62.95 | Force Index | -679 | EOM | -1633.746531 |
-| VPT | -83 | NVI | 1040.16 | VWAP | 2138.86 |
-
-### 🕯️ Price Action
-
-| Price Chg % |
-|------------:|
-| 0.0140 |
-
----
-
-## WIPRO_NS
-
-**Datetime:** `2026-12-31 15:28:00` &nbsp;|&nbsp; **Close:** `185.27` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
-
-### 📈 Trend Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 185.22 | SMA 10 | 185.25 | SMA 20 | 185.19 |
-| SMA 50 | 185.10 | SMA 100 | 184.93 | SMA 200 | 184.79 |
-| EMA 5 | 185.24 | EMA 10 | 185.23 | EMA 20 | 185.19 |
-| EMA 50 | 185.10 | EMA 100 | 184.98 | EMA 200 | 184.79 |
-| WMA 10 | 185.23 | WMA 20 | 185.23 | MACD | 0.0507 |
-| MACD Signal | 0.0546 | MACD Diff | -0.0039 | ADX | 11.84 |
-| ADX+ | 21.83 | ADX- | 20.27 | Aroon Up | 60.00 |
-| Aroon Down | 20.00 | Aroon Ind | 40.00 | CCI | 61.95 |
-| DPO | 0.07 | Mass Index | 24.25 | Ichimoku A | 185.17 |
-| Ichimoku B | 185.11 | Ichimoku Base | 185.11 | Ichimoku Conv | 185.22 |
-| PSAR | 185.35 | STC | 11.39 | TRIX | 0.0043 |
-| Vortex + | 0.97 | Vortex - | 0.88 |  |  |
-
-### 🌡️ Volatility Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 185.27 | KC Middle | 185.18 | KC Lower | 185.09 |
-| DC Upper | 185.37 | DC Middle | 185.13 | DC Lower | 184.90 |
-| ATR | 0.10 | BB Upper | 185.41 | BB Middle | 185.19 |
-| BB Lower | 184.97 | BB %B | 0.6868 | BB Width | 0.2357 |
-| Ulcer Index | 0.06 |  |  |  |  |
-
-### ⚡ Momentum Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 59.15 | RSI 14 | 58.20 | RSI 21 | 57.59 |
-| Stoch %K | 72.22 | Stoch %D | 60.19 | ROC | 0.0648 |
-| Williams %R | -27.78 | Awe. Osc. | 0.0811 | KAMA | 185.24 |
-| PPO | 0.0274 | PVO | 18.0588 | TSI | 14.9368 |
-| Ult. Osc. | 61.28 |  |  |  |  |
-
-### 📦 Volume Indicators
-
-| Indicator | Value | Indicator | Value | Indicator | Value |
-|-----------|------:|-----------|------:|-----------|------:|
-| OBV | -802531 | CMF | 0.2191 | Acc/Dist | -965514 |
-| MFI | 40.28 | Force Index | 372 | EOM | 14.511416 |
-| VPT | -1842 | NVI | 1043.45 | VWAP | 185.20 |
+| OBV | 41369 | CMF | -0.2057 | Acc/Dist | -22761 |
+| MFI | 38.27 | Force Index | -3908 | EOM | -1281240.113888 |
+| VPT | -327 | NVI | 956.10 | VWAP | 13034.99 |
 
 ### 🕯️ Price Action
 
@@ -1008,174 +894,288 @@ Last updated: 2026-12-31 23:28:21 IST
 
 ---
 
-## POWERGRID_NS
+## SUNPHARMA_NS
 
-**Datetime:** `2026-12-31 15:28:00` &nbsp;|&nbsp; **Close:** `272.40` &nbsp;|&nbsp; **Signal:** 🟢 **BUY**
+**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `2142.00` &nbsp;|&nbsp; **Signal:** 🔴 **SELL**
 
 ### 📈 Trend Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 271.59 | SMA 10 | 271.25 | SMA 20 | 271.04 |
-| SMA 50 | 270.58 | SMA 100 | 269.98 | SMA 200 | 269.49 |
-| EMA 5 | 271.80 | EMA 10 | 271.46 | EMA 20 | 271.18 |
-| EMA 50 | 270.70 | EMA 100 | 270.23 | EMA 200 | 269.72 |
-| WMA 10 | 271.50 | WMA 20 | 271.21 | MACD | 0.3129 |
-| MACD Signal | 0.1877 | MACD Diff | 0.1253 | ADX | 23.11 |
-| ADX+ | 55.25 | ADX- | 15.72 | Aroon Up | 100.00 |
-| Aroon Down | 52.00 | Aroon Ind | 48.00 | CCI | 331.52 |
-| DPO | -0.19 | Mass Index | 24.74 | Ichimoku A | 271.65 |
-| Ichimoku B | 271.10 | Ichimoku Base | 271.62 | Ichimoku Conv | 271.68 |
-| PSAR | 270.69 | STC | 87.50 | TRIX | 0.0095 |
-| Vortex + | 1.40 | Vortex - | 0.54 |  |  |
+| SMA 5 | 2142.74 | SMA 10 | 2143.39 | SMA 20 | 2144.91 |
+| SMA 50 | 2147.16 | SMA 100 | 2144.85 | SMA 200 | 2136.31 |
+| EMA 5 | 2142.59 | EMA 10 | 2143.33 | EMA 20 | 2144.40 |
+| EMA 50 | 2145.26 | EMA 100 | 2143.33 | EMA 200 | 2139.72 |
+| WMA 10 | 2142.98 | WMA 20 | 2143.96 | MACD | -1.2418 |
+| MACD Signal | -0.9781 | MACD Diff | -0.2637 | ADX | 30.18 |
+| ADX+ | 9.19 | ADX- | 27.95 | Aroon Up | 32.00 |
+| Aroon Down | 100.00 | Aroon Ind | -68.00 | CCI | -132.16 |
+| DPO | -0.91 | Mass Index | 25.20 | Ichimoku A | 2143.67 |
+| Ichimoku B | 2147.55 | Ichimoku Base | 2144.45 | Ichimoku Conv | 2142.90 |
+| PSAR | 2145.24 | STC | 0.01 | TRIX | -0.0069 |
+| Vortex + | 0.72 | Vortex - | 1.26 |  |  |
 
 ### 🌡️ Volatility Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 271.23 | KC Middle | 271.02 | KC Lower | 270.80 |
-| DC Upper | 272.65 | DC Middle | 271.62 | DC Lower | 270.60 |
-| ATR | 0.28 | BB Upper | 271.97 | BB Middle | 271.04 |
-| BB Lower | 270.11 | BB %B | 1.2284 | BB Width | 0.6876 |
-| Ulcer Index | 0.23 |  |  |  |  |
+| KC Upper | 2146.36 | KC Middle | 2144.90 | KC Lower | 2143.45 |
+| DC Upper | 2148.00 | DC Middle | 2144.45 | DC Lower | 2140.90 |
+| ATR | 1.52 | BB Upper | 2148.85 | BB Middle | 2144.91 |
+| BB Lower | 2140.97 | BB %B | 0.1305 | BB Width | 0.3671 |
+| Ulcer Index | 0.20 |  |  |  |  |
 
 ### ⚡ Momentum Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 85.92 | RSI 14 | 76.50 | RSI 21 | 72.42 |
-| Stoch %K | 87.80 | Stoch %D | 92.90 | ROC | 0.5723 |
-| Williams %R | -12.20 | Awe. Osc. | 0.5622 | KAMA | 271.62 |
-| PPO | 0.1154 | PVO | 58.5485 | TSI | 28.1080 |
-| Ult. Osc. | 71.71 |  |  |  |  |
+| RSI 7 | 23.66 | RSI 14 | 30.64 | RSI 21 | 36.14 |
+| Stoch %K | 15.72 | Stoch %D | 5.24 | ROC | -0.1399 |
+| Williams %R | -84.28 | Awe. Osc. | -2.8012 | KAMA | 2143.75 |
+| PPO | -0.0579 | PVO | -12.7068 | TSI | -29.5626 |
+| Ult. Osc. | 41.21 |  |  |  |  |
 
 ### 📦 Volume Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 7311324 | CMF | 0.2893 | Acc/Dist | 3525457 |
-| MFI | 88.64 | Force Index | 61361 | EOM | 34.240310 |
-| VPT | 7223 | NVI | 991.01 | VWAP | 271.74 |
+| OBV | 716563 | CMF | 0.1666 | Acc/Dist | 706862 |
+| MFI | 12.84 | Force Index | -1059 | EOM | -10178.426016 |
+| VPT | -143 | NVI | 1041.47 | VWAP | 2144.52 |
 
 ### 🕯️ Price Action
 
 | Price Chg % |
 |------------:|
-| 0.0551 |
+| 0.0000 |
+
+---
+
+## WIPRO_NS
+
+**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `184.21` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
+
+### 📈 Trend Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| SMA 5 | 184.26 | SMA 10 | 184.28 | SMA 20 | 184.22 |
+| SMA 50 | 184.20 | SMA 100 | 184.23 | SMA 200 | 184.31 |
+| EMA 5 | 184.25 | EMA 10 | 184.25 | EMA 20 | 184.23 |
+| EMA 50 | 184.22 | EMA 100 | 184.24 | EMA 200 | 184.32 |
+| WMA 10 | 184.27 | WMA 20 | 184.25 | MACD | 0.0230 |
+| MACD Signal | 0.0217 | MACD Diff | 0.0013 | ADX | 18.71 |
+| ADX+ | 14.39 | ADX- | 20.13 | Aroon Up | 72.00 |
+| Aroon Down | 16.00 | Aroon Ind | 56.00 | CCI | 27.39 |
+| DPO | 0.01 | Mass Index | 23.30 | Ichimoku A | 184.20 |
+| Ichimoku B | 184.19 | Ichimoku Base | 184.17 | Ichimoku Conv | 184.24 |
+| PSAR | 184.33 | STC | 65.05 | TRIX | 0.0017 |
+| Vortex + | 1.07 | Vortex - | 0.83 |  |  |
+
+### 🌡️ Volatility Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| KC Upper | 184.27 | KC Middle | 184.21 | KC Lower | 184.14 |
+| DC Upper | 184.34 | DC Middle | 184.20 | DC Lower | 184.06 |
+| ATR | 0.08 | BB Upper | 184.37 | BB Middle | 184.22 |
+| BB Lower | 184.06 | BB %B | 0.4762 | BB Width | 0.1707 |
+| Ulcer Index | 0.02 |  |  |  |  |
+
+### ⚡ Momentum Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| RSI 7 | 39.22 | RSI 14 | 47.73 | RSI 21 | 48.91 |
+| Stoch %K | 50.00 | Stoch %D | 66.67 | ROC | 0.0054 |
+| Williams %R | -50.00 | Awe. Osc. | 0.0524 | KAMA | 184.27 |
+| PPO | 0.0125 | PVO | 3.5113 | TSI | 11.9571 |
+| Ult. Osc. | 71.02 |  |  |  |  |
+
+### 📦 Volume Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| OBV | -293358 | CMF | 0.6922 | Acc/Dist | -646189 |
+| MFI | 75.55 | Force Index | 29 | EOM | -25.593327 |
+| VPT | -897 | NVI | 1038.47 | VWAP | 184.25 |
+
+### 🕯️ Price Action
+
+| Price Chg % |
+|------------:|
+| -0.0380 |
+
+---
+
+## POWERGRID_NS
+
+**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `272.35` &nbsp;|&nbsp; **Signal:** 🔴 **SELL**
+
+### 📈 Trend Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| SMA 5 | 272.34 | SMA 10 | 272.40 | SMA 20 | 272.46 |
+| SMA 50 | 272.35 | SMA 100 | 272.17 | SMA 200 | 272.09 |
+| EMA 5 | 272.35 | EMA 10 | 272.38 | EMA 20 | 272.41 |
+| EMA 50 | 272.35 | EMA 100 | 272.23 | EMA 200 | 271.94 |
+| WMA 10 | 272.35 | WMA 20 | 272.42 | MACD | -0.0155 |
+| MACD Signal | 0.0132 | MACD Diff | -0.0287 | ADX | 22.43 |
+| ADX+ | 15.28 | ADX- | 17.11 | Aroon Up | 8.00 |
+| Aroon Down | 84.00 | Aroon Ind | -76.00 | CCI | -34.98 |
+| DPO | -0.10 | Mass Index | 26.63 | Ichimoku A | 272.45 |
+| Ichimoku B | 272.40 | Ichimoku Base | 272.55 | Ichimoku Conv | 272.35 |
+| PSAR | 272.00 | STC | 0.62 | TRIX | 0.0009 |
+| Vortex + | 0.92 | Vortex - | 0.98 |  |  |
+
+### 🌡️ Volatility Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| KC Upper | 272.66 | KC Middle | 272.46 | KC Lower | 272.25 |
+| DC Upper | 272.75 | DC Middle | 272.38 | DC Lower | 272.00 |
+| ATR | 0.22 | BB Upper | 272.74 | BB Middle | 272.46 |
+| BB Lower | 272.17 | BB %B | 0.3166 | BB Width | 0.2101 |
+| Ulcer Index | 0.13 |  |  |  |  |
+
+### ⚡ Momentum Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| RSI 7 | 44.85 | RSI 14 | 47.58 | RSI 21 | 49.30 |
+| Stoch %K | 46.67 | Stoch %D | 46.67 | ROC | -0.0550 |
+| Williams %R | -53.33 | Awe. Osc. | -0.1237 | KAMA | 272.38 |
+| PPO | -0.0057 | PVO | -1.5677 | TSI | -1.9868 |
+| Ult. Osc. | 44.66 |  |  |  |  |
+
+### 📦 Volume Indicators
+
+| Indicator | Value | Indicator | Value | Indicator | Value |
+|-----------|------:|-----------|------:|-----------|------:|
+| OBV | 7176720 | CMF | -0.0501 | Acc/Dist | 3358961 |
+| MFI | 34.82 | Force Index | -119 | EOM | 50.278726 |
+| VPT | 5741 | NVI | 999.97 | VWAP | 272.43 |
+
+### 🕯️ Price Action
+
+| Price Chg % |
+|------------:|
+| 0.0000 |
 
 ---
 
 ## NTPC_NS
 
-**Datetime:** `2026-12-31 15:28:00` &nbsp;|&nbsp; **Close:** `315.00` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
+**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `315.80` &nbsp;|&nbsp; **Signal:** 🟡 **HOLD**
 
 ### 📈 Trend Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 315.01 | SMA 10 | 315.04 | SMA 20 | 314.92 |
-| SMA 50 | 314.10 | SMA 100 | 313.52 | SMA 200 | 313.30 |
-| EMA 5 | 315.02 | EMA 10 | 315.00 | EMA 20 | 314.83 |
-| EMA 50 | 314.30 | EMA 100 | 313.85 | EMA 200 | 313.57 |
-| WMA 10 | 315.03 | WMA 20 | 314.99 | MACD | 0.2575 |
-| MACD Signal | 0.3085 | MACD Diff | -0.0510 | ADX | 46.54 |
-| ADX+ | 17.61 | ADX- | 15.47 | Aroon Up | 60.00 |
-| Aroon Down | 0.00 | Aroon Ind | 60.00 | CCI | 34.56 |
-| DPO | 0.08 | Mass Index | 25.90 | Ichimoku A | 314.74 |
-| Ichimoku B | 314.15 | Ichimoku Base | 314.52 | Ichimoku Conv | 314.95 |
-| PSAR | 315.20 | STC | 3.91 | TRIX | 0.0148 |
-| Vortex + | 1.04 | Vortex - | 0.82 |  |  |
+| SMA 5 | 316.03 | SMA 10 | 316.09 | SMA 20 | 316.16 |
+| SMA 50 | 316.12 | SMA 100 | 315.94 | SMA 200 | 315.96 |
+| EMA 5 | 316.02 | EMA 10 | 316.08 | EMA 20 | 316.13 |
+| EMA 50 | 316.11 | EMA 100 | 316.02 | EMA 200 | 315.77 |
+| WMA 10 | 316.05 | WMA 20 | 316.14 | MACD | -0.0371 |
+| MACD Signal | -0.0000 | MACD Diff | -0.0371 | ADX | 11.79 |
+| ADX+ | 12.40 | ADX- | 26.73 | Aroon Up | 48.00 |
+| Aroon Down | 100.00 | Aroon Ind | -52.00 | CCI | -179.39 |
+| DPO | 0.29 | Mass Index | 26.82 | Ichimoku A | 315.99 |
+| Ichimoku B | 316.00 | Ichimoku Base | 316.00 | Ichimoku Conv | 315.98 |
+| PSAR | 316.36 | STC | 2.19 | TRIX | 0.0001 |
+| Vortex + | 0.82 | Vortex - | 0.99 |  |  |
 
 ### 🌡️ Volatility Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 315.12 | KC Middle | 314.92 | KC Lower | 314.72 |
-| DC Upper | 315.25 | DC Middle | 314.90 | DC Lower | 314.55 |
-| ATR | 0.24 | BB Upper | 315.28 | BB Middle | 314.92 |
-| BB Lower | 314.56 | BB %B | 0.6116 | BB Width | 0.2276 |
-| Ulcer Index | 0.05 |  |  |  |  |
+| KC Upper | 316.40 | KC Middle | 316.16 | KC Lower | 315.93 |
+| DC Upper | 316.50 | DC Middle | 316.00 | DC Lower | 315.50 |
+| ATR | 0.25 | BB Upper | 316.53 | BB Middle | 316.16 |
+| BB Lower | 315.79 | BB %B | 0.0075 | BB Width | 0.2312 |
+| Ulcer Index | 0.12 |  |  |  |  |
 
 ### ⚡ Momentum Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 51.92 | RSI 14 | 57.78 | RSI 21 | 60.29 |
-| Stoch %K | 54.54 | Stoch %D | 58.66 | ROC | 0.0159 |
-| Williams %R | -45.46 | Awe. Osc. | 0.5162 | KAMA | 314.89 |
-| PPO | 0.0818 | PVO | 13.6540 | TSI | 29.5600 |
-| Ult. Osc. | 46.97 |  |  |  |  |
+| RSI 7 | 32.94 | RSI 14 | 39.78 | RSI 21 | 43.04 |
+| Stoch %K | 30.00 | Stoch %D | 45.90 | ROC | -0.1581 |
+| Williams %R | -70.00 | Awe. Osc. | -0.1406 | KAMA | 316.06 |
+| PPO | -0.0117 | PVO | 7.4283 | TSI | -4.7264 |
+| Ult. Osc. | 47.60 |  |  |  |  |
 
 ### 📦 Volume Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | 1988336 | CMF | -0.1206 | Acc/Dist | 1115710 |
-| MFI | 54.94 | Force Index | -89 | EOM | -4.938386 |
-| VPT | 776 | NVI | 1014.57 | VWAP | 315.02 |
+| OBV | 3952398 | CMF | -0.0973 | Acc/Dist | 1929240 |
+| MFI | 36.99 | Force Index | -1349 | EOM | -769.383123 |
+| VPT | 3803 | NVI | 1001.85 | VWAP | 316.22 |
 
 ### 🕯️ Price Action
 
 | Price Chg % |
 |------------:|
-| -0.0635 |
+| -0.1107 |
 
 ---
 
 ## ONGC_NS
 
-**Datetime:** `2026-12-31 15:28:00` &nbsp;|&nbsp; **Close:** `216.50` &nbsp;|&nbsp; **Signal:** 🟢 **BUY**
+**Datetime:** `2027-01-01 15:28:00` &nbsp;|&nbsp; **Close:** `217.38` &nbsp;|&nbsp; **Signal:** 🔴 **SELL**
 
 ### 📈 Trend Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| SMA 5 | 216.48 | SMA 10 | 216.43 | SMA 20 | 216.31 |
-| SMA 50 | 216.14 | SMA 100 | 215.96 | SMA 200 | 215.72 |
-| EMA 5 | 216.47 | EMA 10 | 216.43 | EMA 20 | 216.34 |
-| EMA 50 | 216.18 | EMA 100 | 216.02 | EMA 200 | 215.80 |
-| WMA 10 | 216.46 | WMA 20 | 216.38 | MACD | 0.1051 |
-| MACD Signal | 0.0927 | MACD Diff | 0.0124 | ADX | 36.61 |
-| ADX+ | 29.77 | ADX- | 11.41 | Aroon Up | 100.00 |
-| Aroon Down | 0.00 | Aroon Ind | 100.00 | CCI | 112.04 |
-| DPO | -0.09 | Mass Index | 24.47 | Ichimoku A | 216.32 |
-| Ichimoku B | 216.16 | Ichimoku Base | 216.27 | Ichimoku Conv | 216.36 |
-| PSAR | 216.30 | STC | 100.00 | TRIX | 0.0061 |
-| Vortex + | 1.30 | Vortex - | 0.67 |  |  |
+| SMA 5 | 217.41 | SMA 10 | 217.39 | SMA 20 | 217.41 |
+| SMA 50 | 217.39 | SMA 100 | 217.23 | SMA 200 | 217.17 |
+| EMA 5 | 217.40 | EMA 10 | 217.40 | EMA 20 | 217.40 |
+| EMA 50 | 217.37 | EMA 100 | 217.29 | EMA 200 | 217.16 |
+| WMA 10 | 217.39 | WMA 20 | 217.40 | MACD | -0.0021 |
+| MACD Signal | 0.0031 | MACD Diff | -0.0051 | ADX | 25.35 |
+| ADX+ | 16.13 | ADX- | 16.39 | Aroon Up | 8.00 |
+| Aroon Down | 80.00 | Aroon Ind | -72.00 | CCI | -52.21 |
+| DPO | 0.09 | Mass Index | 25.77 | Ichimoku A | 217.38 |
+| Ichimoku B | 217.39 | Ichimoku Base | 217.39 | Ichimoku Conv | 217.37 |
+| PSAR | 217.26 | STC | 5.38 | TRIX | 0.0001 |
+| Vortex + | 0.89 | Vortex - | 0.95 |  |  |
 
 ### 🌡️ Volatility Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| KC Upper | 216.37 | KC Middle | 216.30 | KC Lower | 216.24 |
-| DC Upper | 216.50 | DC Middle | 216.31 | DC Lower | 216.11 |
-| ATR | 0.07 | BB Upper | 216.57 | BB Middle | 216.31 |
-| BB Lower | 216.06 | BB %B | 0.8619 | BB Width | 0.2370 |
-| Ulcer Index | 0.01 |  |  |  |  |
+| KC Upper | 217.50 | KC Middle | 217.41 | KC Lower | 217.32 |
+| DC Upper | 217.52 | DC Middle | 217.39 | DC Lower | 217.26 |
+| ATR | 0.10 | BB Upper | 217.53 | BB Middle | 217.41 |
+| BB Lower | 217.30 | BB %B | 0.3529 | BB Width | 0.1094 |
+| Ulcer Index | 0.06 |  |  |  |  |
 
 ### ⚡ Momentum Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| RSI 7 | 80.93 | RSI 14 | 72.59 | RSI 21 | 67.95 |
-| Stoch %K | 100.00 | Stoch %D | 97.98 | ROC | 0.1156 |
-| Williams %R | 0.00 | Awe. Osc. | 0.2450 | KAMA | 216.45 |
-| PPO | 0.0486 | PVO | 22.7683 | TSI | 36.9188 |
-| Ult. Osc. | 85.94 |  |  |  |  |
+| RSI 7 | 46.41 | RSI 14 | 48.30 | RSI 21 | 49.84 |
+| Stoch %K | 50.00 | Stoch %D | 61.54 | ROC | -0.0184 |
+| Williams %R | -50.00 | Awe. Osc. | -0.0493 | KAMA | 217.35 |
+| PPO | -0.0010 | PVO | 13.1513 | TSI | -0.6287 |
+| Ult. Osc. | 66.72 |  |  |  |  |
 
 ### 📦 Volume Indicators
 
 | Indicator | Value | Indicator | Value | Indicator | Value |
 |-----------|------:|-----------|------:|-----------|------:|
-| OBV | -414747 | CMF | 0.6422 | Acc/Dist | -421804 |
-| MFI | 83.26 | Force Index | 417 | EOM | 0.707727 |
-| VPT | -2241 | NVI | 1021.47 | VWAP | 216.38 |
+| OBV | 823097 | CMF | 0.0572 | Acc/Dist | 637269 |
+| MFI | 47.44 | Force Index | 225 | EOM | -21.530473 |
+| VPT | -838 | NVI | 1011.87 | VWAP | 217.39 |
 
 ### 🕯️ Price Action
 
 | Price Chg % |
 |------------:|
-| 0.0046 |
+| -0.0230 |
 
 ---
 
